@@ -1,0 +1,48 @@
+name: Render 16:9 2.5D Historical Map Animation
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Render 16:9 2.5D video frames
+        run: |
+          mkdir -p build
+          python scripts/engine_25d.py --config assets/scene_config.json --output build/video_raw.mp4
+
+      - name: Mix voiceover and situational foley
+        run: |
+          python scripts/foley_mixer.py --config assets/scene_config.json --voice voiceover.mp3 --output build/mixed_audio.wav
+
+      - name: Mux final 16:9 MP4
+        run: |
+          ffmpeg -y -i build/video_raw.mp4 -i build/mixed_audio.wav \
+            -c:v libx264 -preset fast -crf 19 -pix_fmt yuv420p \
+            -c:a aac -b:a 192k -shortest build/final_16x9.mp4
+
+      - name: Upload rendered video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: final_16x9_video
+          path: build/final_16x9.mp4

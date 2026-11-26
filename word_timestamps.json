@@ -1,0 +1,8321 @@
+{
+  "audio_file": "voiceover.mp3",
+  "language": "en",
+  "text": "Rome had one rule, and it was never carved on a single wall. Copy it, improve it, write it down. And the moment it stops working, throw it away. Almost every deadly weapon in the Roman army began as something stolen from an enemy who had just beaten them. Picture a young recruit, handed his first spear. It looks broken. The Roman javelin, the pillum, had a long, thin iron neck behind a small pointed head. When it hit a shield, the point bit deep, and the thin neck bent. For one second, the recruit sees it. The spear is now hanging off the enemy's shield like dead weight. He can't throw it back. He can't fight with it dangling. So he drops the shield. A bent spear in a museum looks like a failure. It was built to bend. Around 260 BC, Rome barely had ships, and Carthage ruled the sea. Then a Carthaginian warship ran aground, and Rome took it apart, plank by plank. Polybius tells us, they trained rowers on wooden benches on dry land. In about two months, they had a fleet. But copying wasn't enough. Rome added a boarding bridge with an iron spike, the corvus. At Mylay, the Carthaginians rammed in, and the spikes slammed down and pinned their decks. Rome turned a sea battle into a land battle. The one kind of fight it knew how to win. The sword came from Spain. Rome met Iberian soldiers in the Punic Wars, lost men to their short, pointed blades, and made the design its own. Then came the drill. Vegesius says the recruits were trained to thrust, not cut, a slash rarely kills, a few inches of steel in the right place does. Short, built for tight ranks, and tucked behind a huge curved shield, lock those shields above your heads, and you get the testudo. A walking roof. Arrows bounced off it like rain. Then there was the artillery. The Scorpio and the Ballista used twisted sinew rope, wound tight, to fire bolts across hundreds of meters. Josephus describes Roman artillery at Jerusalem, and soldiers who drilled with it until it was a reflex. It was hauled on every march, ready to be built the moment the army stopped. At Maiden Castle in England, Mortimer Wheeler found a skeleton with a Ballista bolt still lodged in the spine. But the weapon that won most of Rome's wars wasn't a weapon at all. It was a shovel. At Elysia, Caesar was trapped between a city and a huge relief army. So he built two walls, one facing in, one facing out, studded with pits and sharpened stakes. He surrounded the enemy, and he fenced himself in too. At Masada, the rebels sat on a cliff top fortress that no ram could reach. So Rome did what it always did. It dug. Basket by basket, it heaped up a ramp until the walls were within reach. Up in Scotland, at a fort called Inch Tuthil, Rome gave up and marched away. But before leaving, the soldiers buried nearly a million iron nails in a pit so that no enemy could ever use them. Copy it, improve it, write it down, and when it stops working, drop it. Rome did all of it, including the last part, to itself.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.5,
+      "start_frame": 0,
+      "end_frame": 135,
+      "text": "Rome had one rule, and it was never carved on a single wall.",
+      "words": [
+        {
+          "word": "Rome",
+          "start": 0.0,
+          "end": 0.46,
+          "start_frame": 0,
+          "end_frame": 14
+        },
+        {
+          "word": "had",
+          "start": 0.46,
+          "end": 0.82,
+          "start_frame": 14,
+          "end_frame": 25
+        },
+        {
+          "word": "one",
+          "start": 0.82,
+          "end": 1.14,
+          "start_frame": 25,
+          "end_frame": 34
+        },
+        {
+          "word": "rule,",
+          "start": 1.14,
+          "end": 1.52,
+          "start_frame": 34,
+          "end_frame": 46
+        },
+        {
+          "word": "and",
+          "start": 2.06,
+          "end": 2.26,
+          "start_frame": 62,
+          "end_frame": 68
+        },
+        {
+          "word": "it",
+          "start": 2.26,
+          "end": 2.36,
+          "start_frame": 68,
+          "end_frame": 71
+        },
+        {
+          "word": "was",
+          "start": 2.36,
+          "end": 2.48,
+          "start_frame": 71,
+          "end_frame": 74
+        },
+        {
+          "word": "never",
+          "start": 2.48,
+          "end": 2.84,
+          "start_frame": 74,
+          "end_frame": 85
+        },
+        {
+          "word": "carved",
+          "start": 2.84,
+          "end": 3.26,
+          "start_frame": 85,
+          "end_frame": 98
+        },
+        {
+          "word": "on",
+          "start": 3.26,
+          "end": 3.62,
+          "start_frame": 98,
+          "end_frame": 109
+        },
+        {
+          "word": "a",
+          "start": 3.62,
+          "end": 3.72,
+          "start_frame": 109,
+          "end_frame": 112
+        },
+        {
+          "word": "single",
+          "start": 3.72,
+          "end": 4.0,
+          "start_frame": 112,
+          "end_frame": 120
+        },
+        {
+          "word": "wall.",
+          "start": 4.0,
+          "end": 4.5,
+          "start_frame": 120,
+          "end_frame": 135
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.98,
+      "end": 7.8,
+      "start_frame": 149,
+      "end_frame": 234,
+      "text": "Copy it, improve it, write it down.",
+      "words": [
+        {
+          "word": "Copy",
+          "start": 4.98,
+          "end": 5.36,
+          "start_frame": 149,
+          "end_frame": 161
+        },
+        {
+          "word": "it,",
+          "start": 5.36,
+          "end": 5.58,
+          "start_frame": 161,
+          "end_frame": 167
+        },
+        {
+          "word": "improve",
+          "start": 5.96,
+          "end": 6.28,
+          "start_frame": 179,
+          "end_frame": 188
+        },
+        {
+          "word": "it,",
+          "start": 6.28,
+          "end": 6.68,
+          "start_frame": 188,
+          "end_frame": 200
+        },
+        {
+          "word": "write",
+          "start": 7.02,
+          "end": 7.26,
+          "start_frame": 211,
+          "end_frame": 218
+        },
+        {
+          "word": "it",
+          "start": 7.26,
+          "end": 7.46,
+          "start_frame": 218,
+          "end_frame": 224
+        },
+        {
+          "word": "down.",
+          "start": 7.46,
+          "end": 7.8,
+          "start_frame": 224,
+          "end_frame": 234
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.46,
+      "end": 11.2,
+      "start_frame": 254,
+      "end_frame": 336,
+      "text": "And the moment it stops working, throw it away.",
+      "words": [
+        {
+          "word": "And",
+          "start": 8.46,
+          "end": 8.48,
+          "start_frame": 254,
+          "end_frame": 254
+        },
+        {
+          "word": "the",
+          "start": 8.48,
+          "end": 8.6,
+          "start_frame": 254,
+          "end_frame": 258
+        },
+        {
+          "word": "moment",
+          "start": 8.6,
+          "end": 8.92,
+          "start_frame": 258,
+          "end_frame": 268
+        },
+        {
+          "word": "it",
+          "start": 8.92,
+          "end": 9.12,
+          "start_frame": 268,
+          "end_frame": 274
+        },
+        {
+          "word": "stops",
+          "start": 9.12,
+          "end": 9.44,
+          "start_frame": 274,
+          "end_frame": 283
+        },
+        {
+          "word": "working,",
+          "start": 9.44,
+          "end": 9.92,
+          "start_frame": 283,
+          "end_frame": 298
+        },
+        {
+          "word": "throw",
+          "start": 10.34,
+          "end": 10.76,
+          "start_frame": 310,
+          "end_frame": 323
+        },
+        {
+          "word": "it",
+          "start": 10.76,
+          "end": 10.92,
+          "start_frame": 323,
+          "end_frame": 328
+        },
+        {
+          "word": "away.",
+          "start": 10.92,
+          "end": 11.2,
+          "start_frame": 328,
+          "end_frame": 336
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 11.96,
+      "end": 18.64,
+      "start_frame": 359,
+      "end_frame": 559,
+      "text": "Almost every deadly weapon in the Roman army began as something stolen from an enemy who had just beaten them.",
+      "words": [
+        {
+          "word": "Almost",
+          "start": 11.96,
+          "end": 12.2,
+          "start_frame": 359,
+          "end_frame": 366
+        },
+        {
+          "word": "every",
+          "start": 12.2,
+          "end": 12.7,
+          "start_frame": 366,
+          "end_frame": 381
+        },
+        {
+          "word": "deadly",
+          "start": 12.7,
+          "end": 13.18,
+          "start_frame": 381,
+          "end_frame": 395
+        },
+        {
+          "word": "weapon",
+          "start": 13.18,
+          "end": 13.72,
+          "start_frame": 395,
+          "end_frame": 412
+        },
+        {
+          "word": "in",
+          "start": 13.72,
+          "end": 13.96,
+          "start_frame": 412,
+          "end_frame": 419
+        },
+        {
+          "word": "the",
+          "start": 13.96,
+          "end": 14.08,
+          "start_frame": 419,
+          "end_frame": 422
+        },
+        {
+          "word": "Roman",
+          "start": 14.08,
+          "end": 14.28,
+          "start_frame": 422,
+          "end_frame": 428
+        },
+        {
+          "word": "army",
+          "start": 14.28,
+          "end": 14.68,
+          "start_frame": 428,
+          "end_frame": 440
+        },
+        {
+          "word": "began",
+          "start": 14.68,
+          "end": 15.24,
+          "start_frame": 440,
+          "end_frame": 457
+        },
+        {
+          "word": "as",
+          "start": 15.24,
+          "end": 15.52,
+          "start_frame": 457,
+          "end_frame": 466
+        },
+        {
+          "word": "something",
+          "start": 15.52,
+          "end": 15.92,
+          "start_frame": 466,
+          "end_frame": 478
+        },
+        {
+          "word": "stolen",
+          "start": 15.92,
+          "end": 16.3,
+          "start_frame": 478,
+          "end_frame": 489
+        },
+        {
+          "word": "from",
+          "start": 16.3,
+          "end": 16.78,
+          "start_frame": 489,
+          "end_frame": 503
+        },
+        {
+          "word": "an",
+          "start": 16.78,
+          "end": 16.9,
+          "start_frame": 503,
+          "end_frame": 507
+        },
+        {
+          "word": "enemy",
+          "start": 16.9,
+          "end": 17.24,
+          "start_frame": 507,
+          "end_frame": 517
+        },
+        {
+          "word": "who",
+          "start": 17.24,
+          "end": 17.62,
+          "start_frame": 517,
+          "end_frame": 529
+        },
+        {
+          "word": "had",
+          "start": 17.62,
+          "end": 17.72,
+          "start_frame": 529,
+          "end_frame": 532
+        },
+        {
+          "word": "just",
+          "start": 17.72,
+          "end": 18.04,
+          "start_frame": 532,
+          "end_frame": 541
+        },
+        {
+          "word": "beaten",
+          "start": 18.04,
+          "end": 18.32,
+          "start_frame": 541,
+          "end_frame": 550
+        },
+        {
+          "word": "them.",
+          "start": 18.32,
+          "end": 18.64,
+          "start_frame": 550,
+          "end_frame": 559
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 19.54,
+      "end": 22.8,
+      "start_frame": 586,
+      "end_frame": 684,
+      "text": "Picture a young recruit, handed his first spear.",
+      "words": [
+        {
+          "word": "Picture",
+          "start": 19.54,
+          "end": 19.92,
+          "start_frame": 586,
+          "end_frame": 598
+        },
+        {
+          "word": "a",
+          "start": 19.92,
+          "end": 20.16,
+          "start_frame": 598,
+          "end_frame": 605
+        },
+        {
+          "word": "young",
+          "start": 20.16,
+          "end": 20.4,
+          "start_frame": 605,
+          "end_frame": 612
+        },
+        {
+          "word": "recruit,",
+          "start": 20.4,
+          "end": 20.8,
+          "start_frame": 612,
+          "end_frame": 624
+        },
+        {
+          "word": "handed",
+          "start": 21.38,
+          "end": 21.66,
+          "start_frame": 641,
+          "end_frame": 650
+        },
+        {
+          "word": "his",
+          "start": 21.66,
+          "end": 22.0,
+          "start_frame": 650,
+          "end_frame": 660
+        },
+        {
+          "word": "first",
+          "start": 22.0,
+          "end": 22.32,
+          "start_frame": 660,
+          "end_frame": 670
+        },
+        {
+          "word": "spear.",
+          "start": 22.32,
+          "end": 22.8,
+          "start_frame": 670,
+          "end_frame": 684
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 23.56,
+      "end": 24.8,
+      "start_frame": 707,
+      "end_frame": 744,
+      "text": "It looks broken.",
+      "words": [
+        {
+          "word": "It",
+          "start": 23.56,
+          "end": 23.76,
+          "start_frame": 707,
+          "end_frame": 713
+        },
+        {
+          "word": "looks",
+          "start": 23.76,
+          "end": 24.04,
+          "start_frame": 713,
+          "end_frame": 721
+        },
+        {
+          "word": "broken.",
+          "start": 24.04,
+          "end": 24.8,
+          "start_frame": 721,
+          "end_frame": 744
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 25.44,
+      "end": 32.44,
+      "start_frame": 763,
+      "end_frame": 973,
+      "text": "The Roman javelin, the pillum, had a long, thin iron neck behind a small pointed head.",
+      "words": [
+        {
+          "word": "The",
+          "start": 25.44,
+          "end": 26.0,
+          "start_frame": 763,
+          "end_frame": 780
+        },
+        {
+          "word": "Roman",
+          "start": 26.0,
+          "end": 26.26,
+          "start_frame": 780,
+          "end_frame": 788
+        },
+        {
+          "word": "javelin,",
+          "start": 26.26,
+          "end": 27.06,
+          "start_frame": 788,
+          "end_frame": 812
+        },
+        {
+          "word": "the",
+          "start": 27.24,
+          "end": 27.52,
+          "start_frame": 817,
+          "end_frame": 826
+        },
+        {
+          "word": "pillum,",
+          "start": 27.52,
+          "end": 28.04,
+          "start_frame": 826,
+          "end_frame": 841
+        },
+        {
+          "word": "had",
+          "start": 28.28,
+          "end": 28.6,
+          "start_frame": 848,
+          "end_frame": 858
+        },
+        {
+          "word": "a",
+          "start": 28.6,
+          "end": 28.7,
+          "start_frame": 858,
+          "end_frame": 861
+        },
+        {
+          "word": "long,",
+          "start": 28.7,
+          "end": 29.02,
+          "start_frame": 861,
+          "end_frame": 871
+        },
+        {
+          "word": "thin",
+          "start": 29.02,
+          "end": 29.64,
+          "start_frame": 871,
+          "end_frame": 889
+        },
+        {
+          "word": "iron",
+          "start": 29.64,
+          "end": 30.08,
+          "start_frame": 889,
+          "end_frame": 902
+        },
+        {
+          "word": "neck",
+          "start": 30.08,
+          "end": 30.5,
+          "start_frame": 902,
+          "end_frame": 915
+        },
+        {
+          "word": "behind",
+          "start": 30.5,
+          "end": 30.94,
+          "start_frame": 915,
+          "end_frame": 928
+        },
+        {
+          "word": "a",
+          "start": 30.94,
+          "end": 31.18,
+          "start_frame": 928,
+          "end_frame": 935
+        },
+        {
+          "word": "small",
+          "start": 31.18,
+          "end": 31.5,
+          "start_frame": 935,
+          "end_frame": 945
+        },
+        {
+          "word": "pointed",
+          "start": 31.5,
+          "end": 32.02,
+          "start_frame": 945,
+          "end_frame": 961
+        },
+        {
+          "word": "head.",
+          "start": 32.02,
+          "end": 32.44,
+          "start_frame": 961,
+          "end_frame": 973
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 33.18,
+      "end": 37.5,
+      "start_frame": 995,
+      "end_frame": 1125,
+      "text": "When it hit a shield, the point bit deep, and the thin neck bent.",
+      "words": [
+        {
+          "word": "When",
+          "start": 33.18,
+          "end": 33.3,
+          "start_frame": 995,
+          "end_frame": 999
+        },
+        {
+          "word": "it",
+          "start": 33.3,
+          "end": 33.42,
+          "start_frame": 999,
+          "end_frame": 1003
+        },
+        {
+          "word": "hit",
+          "start": 33.42,
+          "end": 33.62,
+          "start_frame": 1003,
+          "end_frame": 1009
+        },
+        {
+          "word": "a",
+          "start": 33.62,
+          "end": 33.72,
+          "start_frame": 1009,
+          "end_frame": 1012
+        },
+        {
+          "word": "shield,",
+          "start": 33.72,
+          "end": 34.06,
+          "start_frame": 1012,
+          "end_frame": 1022
+        },
+        {
+          "word": "the",
+          "start": 34.58,
+          "end": 34.72,
+          "start_frame": 1037,
+          "end_frame": 1042
+        },
+        {
+          "word": "point",
+          "start": 34.72,
+          "end": 35.0,
+          "start_frame": 1042,
+          "end_frame": 1050
+        },
+        {
+          "word": "bit",
+          "start": 35.0,
+          "end": 35.32,
+          "start_frame": 1050,
+          "end_frame": 1060
+        },
+        {
+          "word": "deep,",
+          "start": 35.32,
+          "end": 35.64,
+          "start_frame": 1060,
+          "end_frame": 1069
+        },
+        {
+          "word": "and",
+          "start": 36.0,
+          "end": 36.38,
+          "start_frame": 1080,
+          "end_frame": 1091
+        },
+        {
+          "word": "the",
+          "start": 36.38,
+          "end": 36.48,
+          "start_frame": 1091,
+          "end_frame": 1094
+        },
+        {
+          "word": "thin",
+          "start": 36.48,
+          "end": 36.72,
+          "start_frame": 1094,
+          "end_frame": 1102
+        },
+        {
+          "word": "neck",
+          "start": 36.72,
+          "end": 37.24,
+          "start_frame": 1102,
+          "end_frame": 1117
+        },
+        {
+          "word": "bent.",
+          "start": 37.24,
+          "end": 37.5,
+          "start_frame": 1117,
+          "end_frame": 1125
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 38.32,
+      "end": 40.76,
+      "start_frame": 1150,
+      "end_frame": 1223,
+      "text": "For one second, the recruit sees it.",
+      "words": [
+        {
+          "word": "For",
+          "start": 38.32,
+          "end": 38.5,
+          "start_frame": 1150,
+          "end_frame": 1155
+        },
+        {
+          "word": "one",
+          "start": 38.5,
+          "end": 38.76,
+          "start_frame": 1155,
+          "end_frame": 1163
+        },
+        {
+          "word": "second,",
+          "start": 38.76,
+          "end": 39.28,
+          "start_frame": 1163,
+          "end_frame": 1178
+        },
+        {
+          "word": "the",
+          "start": 39.74,
+          "end": 39.78,
+          "start_frame": 1192,
+          "end_frame": 1193
+        },
+        {
+          "word": "recruit",
+          "start": 39.78,
+          "end": 40.06,
+          "start_frame": 1193,
+          "end_frame": 1202
+        },
+        {
+          "word": "sees",
+          "start": 40.06,
+          "end": 40.48,
+          "start_frame": 1202,
+          "end_frame": 1214
+        },
+        {
+          "word": "it.",
+          "start": 40.48,
+          "end": 40.76,
+          "start_frame": 1214,
+          "end_frame": 1223
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 41.3,
+      "end": 44.86,
+      "start_frame": 1239,
+      "end_frame": 1346,
+      "text": "The spear is now hanging off the enemy's shield like dead weight.",
+      "words": [
+        {
+          "word": "The",
+          "start": 41.3,
+          "end": 41.4,
+          "start_frame": 1239,
+          "end_frame": 1242
+        },
+        {
+          "word": "spear",
+          "start": 41.4,
+          "end": 41.66,
+          "start_frame": 1242,
+          "end_frame": 1250
+        },
+        {
+          "word": "is",
+          "start": 41.66,
+          "end": 42.04,
+          "start_frame": 1250,
+          "end_frame": 1261
+        },
+        {
+          "word": "now",
+          "start": 42.04,
+          "end": 42.28,
+          "start_frame": 1261,
+          "end_frame": 1268
+        },
+        {
+          "word": "hanging",
+          "start": 42.28,
+          "end": 42.62,
+          "start_frame": 1268,
+          "end_frame": 1279
+        },
+        {
+          "word": "off",
+          "start": 42.62,
+          "end": 42.98,
+          "start_frame": 1279,
+          "end_frame": 1289
+        },
+        {
+          "word": "the",
+          "start": 42.98,
+          "end": 43.16,
+          "start_frame": 1289,
+          "end_frame": 1295
+        },
+        {
+          "word": "enemy's",
+          "start": 43.16,
+          "end": 43.66,
+          "start_frame": 1295,
+          "end_frame": 1310
+        },
+        {
+          "word": "shield",
+          "start": 43.66,
+          "end": 43.94,
+          "start_frame": 1310,
+          "end_frame": 1318
+        },
+        {
+          "word": "like",
+          "start": 43.94,
+          "end": 44.32,
+          "start_frame": 1318,
+          "end_frame": 1330
+        },
+        {
+          "word": "dead",
+          "start": 44.32,
+          "end": 44.6,
+          "start_frame": 1330,
+          "end_frame": 1338
+        },
+        {
+          "word": "weight.",
+          "start": 44.6,
+          "end": 44.86,
+          "start_frame": 1338,
+          "end_frame": 1346
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 45.6,
+      "end": 46.86,
+      "start_frame": 1368,
+      "end_frame": 1406,
+      "text": "He can't throw it back.",
+      "words": [
+        {
+          "word": "He",
+          "start": 45.6,
+          "end": 45.78,
+          "start_frame": 1368,
+          "end_frame": 1373
+        },
+        {
+          "word": "can't",
+          "start": 45.78,
+          "end": 46.18,
+          "start_frame": 1373,
+          "end_frame": 1385
+        },
+        {
+          "word": "throw",
+          "start": 46.18,
+          "end": 46.38,
+          "start_frame": 1385,
+          "end_frame": 1391
+        },
+        {
+          "word": "it",
+          "start": 46.38,
+          "end": 46.58,
+          "start_frame": 1391,
+          "end_frame": 1397
+        },
+        {
+          "word": "back.",
+          "start": 46.58,
+          "end": 46.86,
+          "start_frame": 1397,
+          "end_frame": 1406
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 47.38,
+      "end": 48.78,
+      "start_frame": 1421,
+      "end_frame": 1463,
+      "text": "He can't fight with it dangling.",
+      "words": [
+        {
+          "word": "He",
+          "start": 47.38,
+          "end": 47.48,
+          "start_frame": 1421,
+          "end_frame": 1424
+        },
+        {
+          "word": "can't",
+          "start": 47.48,
+          "end": 47.84,
+          "start_frame": 1424,
+          "end_frame": 1435
+        },
+        {
+          "word": "fight",
+          "start": 47.84,
+          "end": 48.06,
+          "start_frame": 1435,
+          "end_frame": 1442
+        },
+        {
+          "word": "with",
+          "start": 48.06,
+          "end": 48.38,
+          "start_frame": 1442,
+          "end_frame": 1451
+        },
+        {
+          "word": "it",
+          "start": 48.38,
+          "end": 48.5,
+          "start_frame": 1451,
+          "end_frame": 1455
+        },
+        {
+          "word": "dangling.",
+          "start": 48.5,
+          "end": 48.78,
+          "start_frame": 1455,
+          "end_frame": 1463
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 49.6,
+      "end": 50.58,
+      "start_frame": 1488,
+      "end_frame": 1517,
+      "text": "So he drops the shield.",
+      "words": [
+        {
+          "word": "So",
+          "start": 49.6,
+          "end": 49.7,
+          "start_frame": 1488,
+          "end_frame": 1491
+        },
+        {
+          "word": "he",
+          "start": 49.7,
+          "end": 49.84,
+          "start_frame": 1491,
+          "end_frame": 1495
+        },
+        {
+          "word": "drops",
+          "start": 49.84,
+          "end": 50.08,
+          "start_frame": 1495,
+          "end_frame": 1502
+        },
+        {
+          "word": "the",
+          "start": 50.08,
+          "end": 50.36,
+          "start_frame": 1502,
+          "end_frame": 1511
+        },
+        {
+          "word": "shield.",
+          "start": 50.36,
+          "end": 50.58,
+          "start_frame": 1511,
+          "end_frame": 1517
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 51.46,
+      "end": 54.2,
+      "start_frame": 1544,
+      "end_frame": 1626,
+      "text": "A bent spear in a museum looks like a failure.",
+      "words": [
+        {
+          "word": "A",
+          "start": 51.3,
+          "end": 51.62,
+          "start_frame": 1539,
+          "end_frame": 1549
+        },
+        {
+          "word": "bent",
+          "start": 51.62,
+          "end": 51.86,
+          "start_frame": 1549,
+          "end_frame": 1556
+        },
+        {
+          "word": "spear",
+          "start": 51.86,
+          "end": 52.22,
+          "start_frame": 1556,
+          "end_frame": 1567
+        },
+        {
+          "word": "in",
+          "start": 52.22,
+          "end": 52.6,
+          "start_frame": 1567,
+          "end_frame": 1578
+        },
+        {
+          "word": "a",
+          "start": 52.6,
+          "end": 52.68,
+          "start_frame": 1578,
+          "end_frame": 1580
+        },
+        {
+          "word": "museum",
+          "start": 52.68,
+          "end": 52.96,
+          "start_frame": 1580,
+          "end_frame": 1589
+        },
+        {
+          "word": "looks",
+          "start": 52.96,
+          "end": 53.48,
+          "start_frame": 1589,
+          "end_frame": 1604
+        },
+        {
+          "word": "like",
+          "start": 53.48,
+          "end": 53.76,
+          "start_frame": 1604,
+          "end_frame": 1613
+        },
+        {
+          "word": "a",
+          "start": 53.76,
+          "end": 53.82,
+          "start_frame": 1613,
+          "end_frame": 1615
+        },
+        {
+          "word": "failure.",
+          "start": 53.82,
+          "end": 54.2,
+          "start_frame": 1615,
+          "end_frame": 1626
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 54.92,
+      "end": 56.08,
+      "start_frame": 1648,
+      "end_frame": 1682,
+      "text": "It was built to bend.",
+      "words": [
+        {
+          "word": "It",
+          "start": 54.92,
+          "end": 55.04,
+          "start_frame": 1648,
+          "end_frame": 1651
+        },
+        {
+          "word": "was",
+          "start": 55.04,
+          "end": 55.14,
+          "start_frame": 1651,
+          "end_frame": 1654
+        },
+        {
+          "word": "built",
+          "start": 55.14,
+          "end": 55.5,
+          "start_frame": 1654,
+          "end_frame": 1665
+        },
+        {
+          "word": "to",
+          "start": 55.5,
+          "end": 55.8,
+          "start_frame": 1665,
+          "end_frame": 1674
+        },
+        {
+          "word": "bend.",
+          "start": 55.8,
+          "end": 56.08,
+          "start_frame": 1674,
+          "end_frame": 1682
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 56.9,
+      "end": 62.76,
+      "start_frame": 1707,
+      "end_frame": 1883,
+      "text": "Around 260 BC, Rome barely had ships, and Carthage ruled the sea.",
+      "words": [
+        {
+          "word": "Around",
+          "start": 56.9,
+          "end": 57.14,
+          "start_frame": 1707,
+          "end_frame": 1714
+        },
+        {
+          "word": "260",
+          "start": 57.14,
+          "end": 57.6,
+          "start_frame": 1714,
+          "end_frame": 1728
+        },
+        {
+          "word": "BC,",
+          "start": 57.6,
+          "end": 58.62,
+          "start_frame": 1728,
+          "end_frame": 1759
+        },
+        {
+          "word": "Rome",
+          "start": 59.36,
+          "end": 59.7,
+          "start_frame": 1781,
+          "end_frame": 1791
+        },
+        {
+          "word": "barely",
+          "start": 59.7,
+          "end": 60.14,
+          "start_frame": 1791,
+          "end_frame": 1804
+        },
+        {
+          "word": "had",
+          "start": 60.14,
+          "end": 60.46,
+          "start_frame": 1804,
+          "end_frame": 1814
+        },
+        {
+          "word": "ships,",
+          "start": 60.46,
+          "end": 60.74,
+          "start_frame": 1814,
+          "end_frame": 1822
+        },
+        {
+          "word": "and",
+          "start": 61.32,
+          "end": 61.48,
+          "start_frame": 1840,
+          "end_frame": 1844
+        },
+        {
+          "word": "Carthage",
+          "start": 61.48,
+          "end": 62.02,
+          "start_frame": 1844,
+          "end_frame": 1861
+        },
+        {
+          "word": "ruled",
+          "start": 62.02,
+          "end": 62.26,
+          "start_frame": 1861,
+          "end_frame": 1868
+        },
+        {
+          "word": "the",
+          "start": 62.26,
+          "end": 62.56,
+          "start_frame": 1868,
+          "end_frame": 1877
+        },
+        {
+          "word": "sea.",
+          "start": 62.56,
+          "end": 62.76,
+          "start_frame": 1877,
+          "end_frame": 1883
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 63.58,
+      "end": 68.94,
+      "start_frame": 1907,
+      "end_frame": 2068,
+      "text": "Then a Carthaginian warship ran aground, and Rome took it apart, plank by plank.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 63.58,
+          "end": 63.94,
+          "start_frame": 1907,
+          "end_frame": 1918
+        },
+        {
+          "word": "a",
+          "start": 63.94,
+          "end": 64.2,
+          "start_frame": 1918,
+          "end_frame": 1926
+        },
+        {
+          "word": "Carthaginian",
+          "start": 64.2,
+          "end": 64.92,
+          "start_frame": 1926,
+          "end_frame": 1948
+        },
+        {
+          "word": "warship",
+          "start": 64.92,
+          "end": 65.5,
+          "start_frame": 1948,
+          "end_frame": 1965
+        },
+        {
+          "word": "ran",
+          "start": 65.5,
+          "end": 65.76,
+          "start_frame": 1965,
+          "end_frame": 1973
+        },
+        {
+          "word": "aground,",
+          "start": 65.76,
+          "end": 66.2,
+          "start_frame": 1973,
+          "end_frame": 1986
+        },
+        {
+          "word": "and",
+          "start": 66.74,
+          "end": 66.94,
+          "start_frame": 2002,
+          "end_frame": 2008
+        },
+        {
+          "word": "Rome",
+          "start": 66.94,
+          "end": 67.18,
+          "start_frame": 2008,
+          "end_frame": 2015
+        },
+        {
+          "word": "took",
+          "start": 67.18,
+          "end": 67.5,
+          "start_frame": 2015,
+          "end_frame": 2025
+        },
+        {
+          "word": "it",
+          "start": 67.5,
+          "end": 67.64,
+          "start_frame": 2025,
+          "end_frame": 2029
+        },
+        {
+          "word": "apart,",
+          "start": 67.64,
+          "end": 67.96,
+          "start_frame": 2029,
+          "end_frame": 2039
+        },
+        {
+          "word": "plank",
+          "start": 68.22,
+          "end": 68.36,
+          "start_frame": 2047,
+          "end_frame": 2051
+        },
+        {
+          "word": "by",
+          "start": 68.36,
+          "end": 68.66,
+          "start_frame": 2051,
+          "end_frame": 2060
+        },
+        {
+          "word": "plank.",
+          "start": 68.66,
+          "end": 68.94,
+          "start_frame": 2060,
+          "end_frame": 2068
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 70.06,
+      "end": 75.38,
+      "start_frame": 2102,
+      "end_frame": 2261,
+      "text": "Polybius tells us, they trained rowers on wooden benches on dry land.",
+      "words": [
+        {
+          "word": "Polybius",
+          "start": 70.06,
+          "end": 70.7,
+          "start_frame": 2102,
+          "end_frame": 2121
+        },
+        {
+          "word": "tells",
+          "start": 70.7,
+          "end": 71.02,
+          "start_frame": 2121,
+          "end_frame": 2131
+        },
+        {
+          "word": "us,",
+          "start": 71.02,
+          "end": 71.34,
+          "start_frame": 2131,
+          "end_frame": 2140
+        },
+        {
+          "word": "they",
+          "start": 71.84,
+          "end": 72.0,
+          "start_frame": 2155,
+          "end_frame": 2160
+        },
+        {
+          "word": "trained",
+          "start": 72.0,
+          "end": 72.32,
+          "start_frame": 2160,
+          "end_frame": 2170
+        },
+        {
+          "word": "rowers",
+          "start": 72.32,
+          "end": 73.06,
+          "start_frame": 2170,
+          "end_frame": 2192
+        },
+        {
+          "word": "on",
+          "start": 73.06,
+          "end": 73.34,
+          "start_frame": 2192,
+          "end_frame": 2200
+        },
+        {
+          "word": "wooden",
+          "start": 73.34,
+          "end": 73.6,
+          "start_frame": 2200,
+          "end_frame": 2208
+        },
+        {
+          "word": "benches",
+          "start": 73.6,
+          "end": 74.08,
+          "start_frame": 2208,
+          "end_frame": 2222
+        },
+        {
+          "word": "on",
+          "start": 74.08,
+          "end": 74.62,
+          "start_frame": 2222,
+          "end_frame": 2239
+        },
+        {
+          "word": "dry",
+          "start": 74.62,
+          "end": 74.86,
+          "start_frame": 2239,
+          "end_frame": 2246
+        },
+        {
+          "word": "land.",
+          "start": 74.86,
+          "end": 75.38,
+          "start_frame": 2246,
+          "end_frame": 2261
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 75.94,
+      "end": 78.16,
+      "start_frame": 2278,
+      "end_frame": 2345,
+      "text": "In about two months, they had a fleet.",
+      "words": [
+        {
+          "word": "In",
+          "start": 75.78,
+          "end": 76.1,
+          "start_frame": 2273,
+          "end_frame": 2283
+        },
+        {
+          "word": "about",
+          "start": 76.1,
+          "end": 76.3,
+          "start_frame": 2283,
+          "end_frame": 2289
+        },
+        {
+          "word": "two",
+          "start": 76.3,
+          "end": 76.64,
+          "start_frame": 2289,
+          "end_frame": 2299
+        },
+        {
+          "word": "months,",
+          "start": 76.64,
+          "end": 76.98,
+          "start_frame": 2299,
+          "end_frame": 2309
+        },
+        {
+          "word": "they",
+          "start": 77.44,
+          "end": 77.64,
+          "start_frame": 2323,
+          "end_frame": 2329
+        },
+        {
+          "word": "had",
+          "start": 77.64,
+          "end": 77.8,
+          "start_frame": 2329,
+          "end_frame": 2334
+        },
+        {
+          "word": "a",
+          "start": 77.8,
+          "end": 77.9,
+          "start_frame": 2334,
+          "end_frame": 2337
+        },
+        {
+          "word": "fleet.",
+          "start": 77.9,
+          "end": 78.16,
+          "start_frame": 2337,
+          "end_frame": 2345
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 78.92,
+      "end": 80.32,
+      "start_frame": 2368,
+      "end_frame": 2410,
+      "text": "But copying wasn't enough.",
+      "words": [
+        {
+          "word": "But",
+          "start": 78.92,
+          "end": 79.0,
+          "start_frame": 2368,
+          "end_frame": 2370
+        },
+        {
+          "word": "copying",
+          "start": 79.0,
+          "end": 79.32,
+          "start_frame": 2370,
+          "end_frame": 2380
+        },
+        {
+          "word": "wasn't",
+          "start": 79.32,
+          "end": 80.04,
+          "start_frame": 2380,
+          "end_frame": 2401
+        },
+        {
+          "word": "enough.",
+          "start": 80.04,
+          "end": 80.32,
+          "start_frame": 2401,
+          "end_frame": 2410
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 80.94,
+      "end": 85.3,
+      "start_frame": 2428,
+      "end_frame": 2559,
+      "text": "Rome added a boarding bridge with an iron spike, the corvus.",
+      "words": [
+        {
+          "word": "Rome",
+          "start": 80.94,
+          "end": 81.24,
+          "start_frame": 2428,
+          "end_frame": 2437
+        },
+        {
+          "word": "added",
+          "start": 81.24,
+          "end": 81.7,
+          "start_frame": 2437,
+          "end_frame": 2451
+        },
+        {
+          "word": "a",
+          "start": 81.7,
+          "end": 81.98,
+          "start_frame": 2451,
+          "end_frame": 2459
+        },
+        {
+          "word": "boarding",
+          "start": 81.98,
+          "end": 82.28,
+          "start_frame": 2459,
+          "end_frame": 2468
+        },
+        {
+          "word": "bridge",
+          "start": 82.28,
+          "end": 82.68,
+          "start_frame": 2468,
+          "end_frame": 2480
+        },
+        {
+          "word": "with",
+          "start": 82.68,
+          "end": 83.24,
+          "start_frame": 2480,
+          "end_frame": 2497
+        },
+        {
+          "word": "an",
+          "start": 83.24,
+          "end": 83.36,
+          "start_frame": 2497,
+          "end_frame": 2501
+        },
+        {
+          "word": "iron",
+          "start": 83.36,
+          "end": 83.66,
+          "start_frame": 2501,
+          "end_frame": 2510
+        },
+        {
+          "word": "spike,",
+          "start": 83.66,
+          "end": 84.12,
+          "start_frame": 2510,
+          "end_frame": 2524
+        },
+        {
+          "word": "the",
+          "start": 84.6,
+          "end": 84.8,
+          "start_frame": 2538,
+          "end_frame": 2544
+        },
+        {
+          "word": "corvus.",
+          "start": 84.8,
+          "end": 85.3,
+          "start_frame": 2544,
+          "end_frame": 2559
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 85.84,
+      "end": 91.88,
+      "start_frame": 2575,
+      "end_frame": 2756,
+      "text": "At Mylay, the Carthaginians rammed in, and the spikes slammed down and pinned their decks.",
+      "words": [
+        {
+          "word": "At",
+          "start": 85.84,
+          "end": 86.1,
+          "start_frame": 2575,
+          "end_frame": 2583
+        },
+        {
+          "word": "Mylay,",
+          "start": 86.1,
+          "end": 86.58,
+          "start_frame": 2583,
+          "end_frame": 2597
+        },
+        {
+          "word": "the",
+          "start": 87.06,
+          "end": 87.16,
+          "start_frame": 2612,
+          "end_frame": 2615
+        },
+        {
+          "word": "Carthaginians",
+          "start": 87.16,
+          "end": 88.0,
+          "start_frame": 2615,
+          "end_frame": 2640
+        },
+        {
+          "word": "rammed",
+          "start": 88.0,
+          "end": 88.44,
+          "start_frame": 2640,
+          "end_frame": 2653
+        },
+        {
+          "word": "in,",
+          "start": 88.44,
+          "end": 88.78,
+          "start_frame": 2653,
+          "end_frame": 2663
+        },
+        {
+          "word": "and",
+          "start": 89.26,
+          "end": 89.38,
+          "start_frame": 2678,
+          "end_frame": 2681
+        },
+        {
+          "word": "the",
+          "start": 89.38,
+          "end": 89.5,
+          "start_frame": 2681,
+          "end_frame": 2685
+        },
+        {
+          "word": "spikes",
+          "start": 89.5,
+          "end": 89.8,
+          "start_frame": 2685,
+          "end_frame": 2694
+        },
+        {
+          "word": "slammed",
+          "start": 89.8,
+          "end": 90.3,
+          "start_frame": 2694,
+          "end_frame": 2709
+        },
+        {
+          "word": "down",
+          "start": 90.3,
+          "end": 90.78,
+          "start_frame": 2709,
+          "end_frame": 2723
+        },
+        {
+          "word": "and",
+          "start": 90.78,
+          "end": 91.06,
+          "start_frame": 2723,
+          "end_frame": 2732
+        },
+        {
+          "word": "pinned",
+          "start": 91.06,
+          "end": 91.34,
+          "start_frame": 2732,
+          "end_frame": 2740
+        },
+        {
+          "word": "their",
+          "start": 91.34,
+          "end": 91.64,
+          "start_frame": 2740,
+          "end_frame": 2749
+        },
+        {
+          "word": "decks.",
+          "start": 91.64,
+          "end": 91.88,
+          "start_frame": 2749,
+          "end_frame": 2756
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 92.8,
+      "end": 95.94,
+      "start_frame": 2784,
+      "end_frame": 2878,
+      "text": "Rome turned a sea battle into a land battle.",
+      "words": [
+        {
+          "word": "Rome",
+          "start": 92.8,
+          "end": 93.26,
+          "start_frame": 2784,
+          "end_frame": 2798
+        },
+        {
+          "word": "turned",
+          "start": 93.26,
+          "end": 93.68,
+          "start_frame": 2798,
+          "end_frame": 2810
+        },
+        {
+          "word": "a",
+          "start": 93.68,
+          "end": 94.0,
+          "start_frame": 2810,
+          "end_frame": 2820
+        },
+        {
+          "word": "sea",
+          "start": 94.0,
+          "end": 94.2,
+          "start_frame": 2820,
+          "end_frame": 2826
+        },
+        {
+          "word": "battle",
+          "start": 94.2,
+          "end": 94.6,
+          "start_frame": 2826,
+          "end_frame": 2838
+        },
+        {
+          "word": "into",
+          "start": 94.6,
+          "end": 95.08,
+          "start_frame": 2838,
+          "end_frame": 2852
+        },
+        {
+          "word": "a",
+          "start": 95.08,
+          "end": 95.26,
+          "start_frame": 2852,
+          "end_frame": 2858
+        },
+        {
+          "word": "land",
+          "start": 95.26,
+          "end": 95.5,
+          "start_frame": 2858,
+          "end_frame": 2865
+        },
+        {
+          "word": "battle.",
+          "start": 95.5,
+          "end": 95.94,
+          "start_frame": 2865,
+          "end_frame": 2878
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 96.5,
+      "end": 99.18,
+      "start_frame": 2895,
+      "end_frame": 2975,
+      "text": "The one kind of fight it knew how to win.",
+      "words": [
+        {
+          "word": "The",
+          "start": 96.5,
+          "end": 96.62,
+          "start_frame": 2895,
+          "end_frame": 2899
+        },
+        {
+          "word": "one",
+          "start": 96.62,
+          "end": 96.84,
+          "start_frame": 2899,
+          "end_frame": 2905
+        },
+        {
+          "word": "kind",
+          "start": 96.84,
+          "end": 97.22,
+          "start_frame": 2905,
+          "end_frame": 2917
+        },
+        {
+          "word": "of",
+          "start": 97.22,
+          "end": 97.42,
+          "start_frame": 2917,
+          "end_frame": 2923
+        },
+        {
+          "word": "fight",
+          "start": 97.42,
+          "end": 97.74,
+          "start_frame": 2923,
+          "end_frame": 2932
+        },
+        {
+          "word": "it",
+          "start": 97.74,
+          "end": 98.28,
+          "start_frame": 2932,
+          "end_frame": 2948
+        },
+        {
+          "word": "knew",
+          "start": 98.28,
+          "end": 98.52,
+          "start_frame": 2948,
+          "end_frame": 2956
+        },
+        {
+          "word": "how",
+          "start": 98.52,
+          "end": 98.78,
+          "start_frame": 2956,
+          "end_frame": 2963
+        },
+        {
+          "word": "to",
+          "start": 98.78,
+          "end": 98.96,
+          "start_frame": 2963,
+          "end_frame": 2969
+        },
+        {
+          "word": "win.",
+          "start": 98.96,
+          "end": 99.18,
+          "start_frame": 2969,
+          "end_frame": 2975
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 99.92,
+      "end": 101.38,
+      "start_frame": 2998,
+      "end_frame": 3041,
+      "text": "The sword came from Spain.",
+      "words": [
+        {
+          "word": "The",
+          "start": 99.92,
+          "end": 100.04,
+          "start_frame": 2998,
+          "end_frame": 3001
+        },
+        {
+          "word": "sword",
+          "start": 100.04,
+          "end": 100.38,
+          "start_frame": 3001,
+          "end_frame": 3011
+        },
+        {
+          "word": "came",
+          "start": 100.38,
+          "end": 100.72,
+          "start_frame": 3011,
+          "end_frame": 3022
+        },
+        {
+          "word": "from",
+          "start": 100.72,
+          "end": 101.06,
+          "start_frame": 3022,
+          "end_frame": 3032
+        },
+        {
+          "word": "Spain.",
+          "start": 101.06,
+          "end": 101.38,
+          "start_frame": 3032,
+          "end_frame": 3041
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 102.18,
+      "end": 108.28,
+      "start_frame": 3065,
+      "end_frame": 3248,
+      "text": "Rome met Iberian soldiers in the Punic Wars, lost men to their short, pointed blades,",
+      "words": [
+        {
+          "word": "Rome",
+          "start": 102.04,
+          "end": 102.4,
+          "start_frame": 3061,
+          "end_frame": 3072
+        },
+        {
+          "word": "met",
+          "start": 102.4,
+          "end": 102.86,
+          "start_frame": 3072,
+          "end_frame": 3086
+        },
+        {
+          "word": "Iberian",
+          "start": 102.86,
+          "end": 103.56,
+          "start_frame": 3086,
+          "end_frame": 3107
+        },
+        {
+          "word": "soldiers",
+          "start": 103.56,
+          "end": 103.82,
+          "start_frame": 3107,
+          "end_frame": 3115
+        },
+        {
+          "word": "in",
+          "start": 103.82,
+          "end": 104.34,
+          "start_frame": 3115,
+          "end_frame": 3130
+        },
+        {
+          "word": "the",
+          "start": 104.34,
+          "end": 104.42,
+          "start_frame": 3130,
+          "end_frame": 3133
+        },
+        {
+          "word": "Punic",
+          "start": 104.42,
+          "end": 104.82,
+          "start_frame": 3133,
+          "end_frame": 3145
+        },
+        {
+          "word": "Wars,",
+          "start": 104.82,
+          "end": 105.14,
+          "start_frame": 3145,
+          "end_frame": 3154
+        },
+        {
+          "word": "lost",
+          "start": 105.72,
+          "end": 106.12,
+          "start_frame": 3172,
+          "end_frame": 3184
+        },
+        {
+          "word": "men",
+          "start": 106.12,
+          "end": 106.5,
+          "start_frame": 3184,
+          "end_frame": 3195
+        },
+        {
+          "word": "to",
+          "start": 106.5,
+          "end": 106.78,
+          "start_frame": 3195,
+          "end_frame": 3203
+        },
+        {
+          "word": "their",
+          "start": 106.78,
+          "end": 106.92,
+          "start_frame": 3203,
+          "end_frame": 3208
+        },
+        {
+          "word": "short,",
+          "start": 106.92,
+          "end": 107.28,
+          "start_frame": 3208,
+          "end_frame": 3218
+        },
+        {
+          "word": "pointed",
+          "start": 107.56,
+          "end": 108.04,
+          "start_frame": 3227,
+          "end_frame": 3241
+        },
+        {
+          "word": "blades,",
+          "start": 108.04,
+          "end": 108.28,
+          "start_frame": 3241,
+          "end_frame": 3248
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 108.94,
+      "end": 110.58,
+      "start_frame": 3268,
+      "end_frame": 3317,
+      "text": "and made the design its own.",
+      "words": [
+        {
+          "word": "and",
+          "start": 108.94,
+          "end": 109.26,
+          "start_frame": 3268,
+          "end_frame": 3278
+        },
+        {
+          "word": "made",
+          "start": 109.26,
+          "end": 109.46,
+          "start_frame": 3278,
+          "end_frame": 3284
+        },
+        {
+          "word": "the",
+          "start": 109.46,
+          "end": 109.64,
+          "start_frame": 3284,
+          "end_frame": 3289
+        },
+        {
+          "word": "design",
+          "start": 109.64,
+          "end": 110.0,
+          "start_frame": 3289,
+          "end_frame": 3300
+        },
+        {
+          "word": "its",
+          "start": 110.0,
+          "end": 110.32,
+          "start_frame": 3300,
+          "end_frame": 3310
+        },
+        {
+          "word": "own.",
+          "start": 110.32,
+          "end": 110.58,
+          "start_frame": 3310,
+          "end_frame": 3317
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 111.32,
+      "end": 112.64,
+      "start_frame": 3340,
+      "end_frame": 3379,
+      "text": "Then came the drill.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 111.32,
+          "end": 111.6,
+          "start_frame": 3340,
+          "end_frame": 3348
+        },
+        {
+          "word": "came",
+          "start": 111.6,
+          "end": 111.96,
+          "start_frame": 3348,
+          "end_frame": 3359
+        },
+        {
+          "word": "the",
+          "start": 111.96,
+          "end": 112.38,
+          "start_frame": 3359,
+          "end_frame": 3371
+        },
+        {
+          "word": "drill.",
+          "start": 112.38,
+          "end": 112.64,
+          "start_frame": 3371,
+          "end_frame": 3379
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 113.62,
+      "end": 120.3,
+      "start_frame": 3409,
+      "end_frame": 3609,
+      "text": "Vegesius says the recruits were trained to thrust, not cut, a slash rarely kills,",
+      "words": [
+        {
+          "word": "Vegesius",
+          "start": 113.62,
+          "end": 114.34,
+          "start_frame": 3409,
+          "end_frame": 3430
+        },
+        {
+          "word": "says",
+          "start": 114.34,
+          "end": 114.72,
+          "start_frame": 3430,
+          "end_frame": 3442
+        },
+        {
+          "word": "the",
+          "start": 114.72,
+          "end": 115.04,
+          "start_frame": 3442,
+          "end_frame": 3451
+        },
+        {
+          "word": "recruits",
+          "start": 115.04,
+          "end": 115.28,
+          "start_frame": 3451,
+          "end_frame": 3458
+        },
+        {
+          "word": "were",
+          "start": 115.28,
+          "end": 115.72,
+          "start_frame": 3458,
+          "end_frame": 3472
+        },
+        {
+          "word": "trained",
+          "start": 115.72,
+          "end": 116.1,
+          "start_frame": 3472,
+          "end_frame": 3483
+        },
+        {
+          "word": "to",
+          "start": 116.1,
+          "end": 116.48,
+          "start_frame": 3483,
+          "end_frame": 3494
+        },
+        {
+          "word": "thrust,",
+          "start": 116.48,
+          "end": 116.82,
+          "start_frame": 3494,
+          "end_frame": 3505
+        },
+        {
+          "word": "not",
+          "start": 117.58,
+          "end": 117.82,
+          "start_frame": 3527,
+          "end_frame": 3535
+        },
+        {
+          "word": "cut,",
+          "start": 117.82,
+          "end": 118.16,
+          "start_frame": 3535,
+          "end_frame": 3545
+        },
+        {
+          "word": "a",
+          "start": 118.94,
+          "end": 118.98,
+          "start_frame": 3568,
+          "end_frame": 3569
+        },
+        {
+          "word": "slash",
+          "start": 118.98,
+          "end": 119.28,
+          "start_frame": 3569,
+          "end_frame": 3578
+        },
+        {
+          "word": "rarely",
+          "start": 119.28,
+          "end": 119.8,
+          "start_frame": 3578,
+          "end_frame": 3594
+        },
+        {
+          "word": "kills,",
+          "start": 119.8,
+          "end": 120.3,
+          "start_frame": 3594,
+          "end_frame": 3609
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 121.04,
+      "end": 123.7,
+      "start_frame": 3631,
+      "end_frame": 3711,
+      "text": "a few inches of steel in the right place does.",
+      "words": [
+        {
+          "word": "a",
+          "start": 121.04,
+          "end": 121.16,
+          "start_frame": 3631,
+          "end_frame": 3635
+        },
+        {
+          "word": "few",
+          "start": 121.16,
+          "end": 121.42,
+          "start_frame": 3635,
+          "end_frame": 3643
+        },
+        {
+          "word": "inches",
+          "start": 121.42,
+          "end": 121.7,
+          "start_frame": 3643,
+          "end_frame": 3651
+        },
+        {
+          "word": "of",
+          "start": 121.7,
+          "end": 121.98,
+          "start_frame": 3651,
+          "end_frame": 3659
+        },
+        {
+          "word": "steel",
+          "start": 121.98,
+          "end": 122.24,
+          "start_frame": 3659,
+          "end_frame": 3667
+        },
+        {
+          "word": "in",
+          "start": 122.24,
+          "end": 122.58,
+          "start_frame": 3667,
+          "end_frame": 3677
+        },
+        {
+          "word": "the",
+          "start": 122.58,
+          "end": 122.68,
+          "start_frame": 3677,
+          "end_frame": 3680
+        },
+        {
+          "word": "right",
+          "start": 122.68,
+          "end": 122.88,
+          "start_frame": 3680,
+          "end_frame": 3686
+        },
+        {
+          "word": "place",
+          "start": 122.88,
+          "end": 123.26,
+          "start_frame": 3686,
+          "end_frame": 3698
+        },
+        {
+          "word": "does.",
+          "start": 123.26,
+          "end": 123.7,
+          "start_frame": 3698,
+          "end_frame": 3711
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 124.4,
+      "end": 129.62,
+      "start_frame": 3732,
+      "end_frame": 3889,
+      "text": "Short, built for tight ranks, and tucked behind a huge curved shield,",
+      "words": [
+        {
+          "word": "Short,",
+          "start": 124.4,
+          "end": 124.76,
+          "start_frame": 3732,
+          "end_frame": 3743
+        },
+        {
+          "word": "built",
+          "start": 125.26,
+          "end": 125.58,
+          "start_frame": 3758,
+          "end_frame": 3767
+        },
+        {
+          "word": "for",
+          "start": 125.58,
+          "end": 125.88,
+          "start_frame": 3767,
+          "end_frame": 3776
+        },
+        {
+          "word": "tight",
+          "start": 125.88,
+          "end": 126.16,
+          "start_frame": 3776,
+          "end_frame": 3785
+        },
+        {
+          "word": "ranks,",
+          "start": 126.16,
+          "end": 126.52,
+          "start_frame": 3785,
+          "end_frame": 3796
+        },
+        {
+          "word": "and",
+          "start": 127.26,
+          "end": 127.4,
+          "start_frame": 3818,
+          "end_frame": 3822
+        },
+        {
+          "word": "tucked",
+          "start": 127.4,
+          "end": 127.62,
+          "start_frame": 3822,
+          "end_frame": 3829
+        },
+        {
+          "word": "behind",
+          "start": 127.62,
+          "end": 128.1,
+          "start_frame": 3829,
+          "end_frame": 3843
+        },
+        {
+          "word": "a",
+          "start": 128.1,
+          "end": 128.36,
+          "start_frame": 3843,
+          "end_frame": 3851
+        },
+        {
+          "word": "huge",
+          "start": 128.36,
+          "end": 128.74,
+          "start_frame": 3851,
+          "end_frame": 3862
+        },
+        {
+          "word": "curved",
+          "start": 128.74,
+          "end": 129.18,
+          "start_frame": 3862,
+          "end_frame": 3875
+        },
+        {
+          "word": "shield,",
+          "start": 129.18,
+          "end": 129.62,
+          "start_frame": 3875,
+          "end_frame": 3889
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 130.42,
+      "end": 134.04,
+      "start_frame": 3913,
+      "end_frame": 4021,
+      "text": "lock those shields above your heads, and you get the testudo.",
+      "words": [
+        {
+          "word": "lock",
+          "start": 130.34,
+          "end": 130.66,
+          "start_frame": 3910,
+          "end_frame": 3920
+        },
+        {
+          "word": "those",
+          "start": 130.66,
+          "end": 130.98,
+          "start_frame": 3920,
+          "end_frame": 3929
+        },
+        {
+          "word": "shields",
+          "start": 130.98,
+          "end": 131.3,
+          "start_frame": 3929,
+          "end_frame": 3939
+        },
+        {
+          "word": "above",
+          "start": 131.3,
+          "end": 131.66,
+          "start_frame": 3939,
+          "end_frame": 3950
+        },
+        {
+          "word": "your",
+          "start": 131.66,
+          "end": 131.94,
+          "start_frame": 3950,
+          "end_frame": 3958
+        },
+        {
+          "word": "heads,",
+          "start": 131.94,
+          "end": 132.28,
+          "start_frame": 3958,
+          "end_frame": 3968
+        },
+        {
+          "word": "and",
+          "start": 132.78,
+          "end": 133.0,
+          "start_frame": 3983,
+          "end_frame": 3990
+        },
+        {
+          "word": "you",
+          "start": 133.0,
+          "end": 133.18,
+          "start_frame": 3990,
+          "end_frame": 3995
+        },
+        {
+          "word": "get",
+          "start": 133.18,
+          "end": 133.42,
+          "start_frame": 3995,
+          "end_frame": 4003
+        },
+        {
+          "word": "the",
+          "start": 133.42,
+          "end": 133.56,
+          "start_frame": 4003,
+          "end_frame": 4007
+        },
+        {
+          "word": "testudo.",
+          "start": 133.56,
+          "end": 134.04,
+          "start_frame": 4007,
+          "end_frame": 4021
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 134.8,
+      "end": 135.72,
+      "start_frame": 4044,
+      "end_frame": 4072,
+      "text": "A walking roof.",
+      "words": [
+        {
+          "word": "A",
+          "start": 134.8,
+          "end": 134.88,
+          "start_frame": 4044,
+          "end_frame": 4046
+        },
+        {
+          "word": "walking",
+          "start": 134.88,
+          "end": 135.32,
+          "start_frame": 4046,
+          "end_frame": 4060
+        },
+        {
+          "word": "roof.",
+          "start": 135.32,
+          "end": 135.72,
+          "start_frame": 4060,
+          "end_frame": 4072
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 136.52,
+      "end": 138.44,
+      "start_frame": 4096,
+      "end_frame": 4153,
+      "text": "Arrows bounced off it like rain.",
+      "words": [
+        {
+          "word": "Arrows",
+          "start": 136.52,
+          "end": 136.9,
+          "start_frame": 4096,
+          "end_frame": 4107
+        },
+        {
+          "word": "bounced",
+          "start": 136.9,
+          "end": 137.32,
+          "start_frame": 4107,
+          "end_frame": 4120
+        },
+        {
+          "word": "off",
+          "start": 137.32,
+          "end": 137.82,
+          "start_frame": 4120,
+          "end_frame": 4135
+        },
+        {
+          "word": "it",
+          "start": 137.82,
+          "end": 138.0,
+          "start_frame": 4135,
+          "end_frame": 4140
+        },
+        {
+          "word": "like",
+          "start": 138.0,
+          "end": 138.2,
+          "start_frame": 4140,
+          "end_frame": 4146
+        },
+        {
+          "word": "rain.",
+          "start": 138.2,
+          "end": 138.44,
+          "start_frame": 4146,
+          "end_frame": 4153
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 139.32,
+      "end": 140.6,
+      "start_frame": 4180,
+      "end_frame": 4218,
+      "text": "Then there was the artillery.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 139.32,
+          "end": 139.6,
+          "start_frame": 4180,
+          "end_frame": 4188
+        },
+        {
+          "word": "there",
+          "start": 139.6,
+          "end": 139.94,
+          "start_frame": 4188,
+          "end_frame": 4198
+        },
+        {
+          "word": "was",
+          "start": 139.94,
+          "end": 140.12,
+          "start_frame": 4198,
+          "end_frame": 4204
+        },
+        {
+          "word": "the",
+          "start": 140.12,
+          "end": 140.28,
+          "start_frame": 4204,
+          "end_frame": 4208
+        },
+        {
+          "word": "artillery.",
+          "start": 140.28,
+          "end": 140.6,
+          "start_frame": 4208,
+          "end_frame": 4218
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 141.5,
+      "end": 146.22,
+      "start_frame": 4245,
+      "end_frame": 4387,
+      "text": "The Scorpio and the Ballista used twisted sinew rope, wound tight,",
+      "words": [
+        {
+          "word": "The",
+          "start": 141.5,
+          "end": 141.56,
+          "start_frame": 4245,
+          "end_frame": 4247
+        },
+        {
+          "word": "Scorpio",
+          "start": 141.56,
+          "end": 142.22,
+          "start_frame": 4247,
+          "end_frame": 4267
+        },
+        {
+          "word": "and",
+          "start": 142.22,
+          "end": 142.66,
+          "start_frame": 4267,
+          "end_frame": 4280
+        },
+        {
+          "word": "the",
+          "start": 142.66,
+          "end": 142.76,
+          "start_frame": 4280,
+          "end_frame": 4283
+        },
+        {
+          "word": "Ballista",
+          "start": 142.76,
+          "end": 143.2,
+          "start_frame": 4283,
+          "end_frame": 4296
+        },
+        {
+          "word": "used",
+          "start": 143.2,
+          "end": 143.82,
+          "start_frame": 4296,
+          "end_frame": 4315
+        },
+        {
+          "word": "twisted",
+          "start": 143.82,
+          "end": 144.18,
+          "start_frame": 4315,
+          "end_frame": 4325
+        },
+        {
+          "word": "sinew",
+          "start": 144.18,
+          "end": 144.92,
+          "start_frame": 4325,
+          "end_frame": 4348
+        },
+        {
+          "word": "rope,",
+          "start": 144.92,
+          "end": 145.18,
+          "start_frame": 4348,
+          "end_frame": 4355
+        },
+        {
+          "word": "wound",
+          "start": 145.48,
+          "end": 145.74,
+          "start_frame": 4364,
+          "end_frame": 4372
+        },
+        {
+          "word": "tight,",
+          "start": 145.74,
+          "end": 146.22,
+          "start_frame": 4372,
+          "end_frame": 4387
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 146.68,
+      "end": 148.9,
+      "start_frame": 4400,
+      "end_frame": 4467,
+      "text": "to fire bolts across hundreds of meters.",
+      "words": [
+        {
+          "word": "to",
+          "start": 146.68,
+          "end": 146.86,
+          "start_frame": 4400,
+          "end_frame": 4406
+        },
+        {
+          "word": "fire",
+          "start": 146.86,
+          "end": 147.16,
+          "start_frame": 4406,
+          "end_frame": 4415
+        },
+        {
+          "word": "bolts",
+          "start": 147.16,
+          "end": 147.48,
+          "start_frame": 4415,
+          "end_frame": 4424
+        },
+        {
+          "word": "across",
+          "start": 147.48,
+          "end": 147.9,
+          "start_frame": 4424,
+          "end_frame": 4437
+        },
+        {
+          "word": "hundreds",
+          "start": 147.9,
+          "end": 148.4,
+          "start_frame": 4437,
+          "end_frame": 4452
+        },
+        {
+          "word": "of",
+          "start": 148.4,
+          "end": 148.66,
+          "start_frame": 4452,
+          "end_frame": 4460
+        },
+        {
+          "word": "meters.",
+          "start": 148.66,
+          "end": 148.9,
+          "start_frame": 4460,
+          "end_frame": 4467
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 149.82,
+      "end": 152.62,
+      "start_frame": 4495,
+      "end_frame": 4579,
+      "text": "Josephus describes Roman artillery at Jerusalem,",
+      "words": [
+        {
+          "word": "Josephus",
+          "start": 149.82,
+          "end": 150.46,
+          "start_frame": 4495,
+          "end_frame": 4514
+        },
+        {
+          "word": "describes",
+          "start": 150.46,
+          "end": 150.76,
+          "start_frame": 4514,
+          "end_frame": 4523
+        },
+        {
+          "word": "Roman",
+          "start": 150.76,
+          "end": 151.4,
+          "start_frame": 4523,
+          "end_frame": 4542
+        },
+        {
+          "word": "artillery",
+          "start": 151.4,
+          "end": 151.78,
+          "start_frame": 4542,
+          "end_frame": 4553
+        },
+        {
+          "word": "at",
+          "start": 151.78,
+          "end": 152.34,
+          "start_frame": 4553,
+          "end_frame": 4570
+        },
+        {
+          "word": "Jerusalem,",
+          "start": 152.34,
+          "end": 152.62,
+          "start_frame": 4570,
+          "end_frame": 4579
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 153.26,
+      "end": 156.12,
+      "start_frame": 4598,
+      "end_frame": 4684,
+      "text": "and soldiers who drilled with it until it was a reflex.",
+      "words": [
+        {
+          "word": "and",
+          "start": 153.26,
+          "end": 153.54,
+          "start_frame": 4598,
+          "end_frame": 4606
+        },
+        {
+          "word": "soldiers",
+          "start": 153.54,
+          "end": 153.96,
+          "start_frame": 4606,
+          "end_frame": 4619
+        },
+        {
+          "word": "who",
+          "start": 153.96,
+          "end": 154.28,
+          "start_frame": 4619,
+          "end_frame": 4628
+        },
+        {
+          "word": "drilled",
+          "start": 154.28,
+          "end": 154.48,
+          "start_frame": 4628,
+          "end_frame": 4634
+        },
+        {
+          "word": "with",
+          "start": 154.48,
+          "end": 154.86,
+          "start_frame": 4634,
+          "end_frame": 4646
+        },
+        {
+          "word": "it",
+          "start": 154.86,
+          "end": 155.04,
+          "start_frame": 4646,
+          "end_frame": 4651
+        },
+        {
+          "word": "until",
+          "start": 155.04,
+          "end": 155.34,
+          "start_frame": 4651,
+          "end_frame": 4660
+        },
+        {
+          "word": "it",
+          "start": 155.34,
+          "end": 155.6,
+          "start_frame": 4660,
+          "end_frame": 4668
+        },
+        {
+          "word": "was",
+          "start": 155.6,
+          "end": 155.74,
+          "start_frame": 4668,
+          "end_frame": 4672
+        },
+        {
+          "word": "a",
+          "start": 155.74,
+          "end": 155.82,
+          "start_frame": 4672,
+          "end_frame": 4675
+        },
+        {
+          "word": "reflex.",
+          "start": 155.82,
+          "end": 156.12,
+          "start_frame": 4675,
+          "end_frame": 4684
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 156.92,
+      "end": 161.94,
+      "start_frame": 4708,
+      "end_frame": 4858,
+      "text": "It was hauled on every march, ready to be built the moment the army stopped.",
+      "words": [
+        {
+          "word": "It",
+          "start": 156.76,
+          "end": 157.1,
+          "start_frame": 4703,
+          "end_frame": 4713
+        },
+        {
+          "word": "was",
+          "start": 157.1,
+          "end": 157.28,
+          "start_frame": 4713,
+          "end_frame": 4718
+        },
+        {
+          "word": "hauled",
+          "start": 157.28,
+          "end": 157.6,
+          "start_frame": 4718,
+          "end_frame": 4728
+        },
+        {
+          "word": "on",
+          "start": 157.6,
+          "end": 157.94,
+          "start_frame": 4728,
+          "end_frame": 4738
+        },
+        {
+          "word": "every",
+          "start": 157.94,
+          "end": 158.3,
+          "start_frame": 4738,
+          "end_frame": 4749
+        },
+        {
+          "word": "march,",
+          "start": 158.3,
+          "end": 158.7,
+          "start_frame": 4749,
+          "end_frame": 4761
+        },
+        {
+          "word": "ready",
+          "start": 159.26,
+          "end": 159.62,
+          "start_frame": 4778,
+          "end_frame": 4789
+        },
+        {
+          "word": "to",
+          "start": 159.62,
+          "end": 159.82,
+          "start_frame": 4789,
+          "end_frame": 4795
+        },
+        {
+          "word": "be",
+          "start": 159.82,
+          "end": 159.94,
+          "start_frame": 4795,
+          "end_frame": 4798
+        },
+        {
+          "word": "built",
+          "start": 159.94,
+          "end": 160.28,
+          "start_frame": 4798,
+          "end_frame": 4808
+        },
+        {
+          "word": "the",
+          "start": 160.28,
+          "end": 160.5,
+          "start_frame": 4808,
+          "end_frame": 4815
+        },
+        {
+          "word": "moment",
+          "start": 160.5,
+          "end": 160.92,
+          "start_frame": 4815,
+          "end_frame": 4828
+        },
+        {
+          "word": "the",
+          "start": 160.92,
+          "end": 161.22,
+          "start_frame": 4828,
+          "end_frame": 4837
+        },
+        {
+          "word": "army",
+          "start": 161.22,
+          "end": 161.48,
+          "start_frame": 4837,
+          "end_frame": 4844
+        },
+        {
+          "word": "stopped.",
+          "start": 161.48,
+          "end": 161.94,
+          "start_frame": 4844,
+          "end_frame": 4858
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 162.88,
+      "end": 168.7,
+      "start_frame": 4886,
+      "end_frame": 5061,
+      "text": "At Maiden Castle in England, Mortimer Wheeler found a skeleton with a Ballista bolt still",
+      "words": [
+        {
+          "word": "At",
+          "start": 162.88,
+          "end": 163.04,
+          "start_frame": 4886,
+          "end_frame": 4891
+        },
+        {
+          "word": "Maiden",
+          "start": 163.04,
+          "end": 163.26,
+          "start_frame": 4891,
+          "end_frame": 4898
+        },
+        {
+          "word": "Castle",
+          "start": 163.26,
+          "end": 163.78,
+          "start_frame": 4898,
+          "end_frame": 4913
+        },
+        {
+          "word": "in",
+          "start": 163.78,
+          "end": 164.12,
+          "start_frame": 4913,
+          "end_frame": 4924
+        },
+        {
+          "word": "England,",
+          "start": 164.12,
+          "end": 164.48,
+          "start_frame": 4924,
+          "end_frame": 4934
+        },
+        {
+          "word": "Mortimer",
+          "start": 165.08,
+          "end": 165.48,
+          "start_frame": 4952,
+          "end_frame": 4964
+        },
+        {
+          "word": "Wheeler",
+          "start": 165.48,
+          "end": 165.82,
+          "start_frame": 4964,
+          "end_frame": 4975
+        },
+        {
+          "word": "found",
+          "start": 165.82,
+          "end": 166.48,
+          "start_frame": 4975,
+          "end_frame": 4994
+        },
+        {
+          "word": "a",
+          "start": 166.48,
+          "end": 166.6,
+          "start_frame": 4994,
+          "end_frame": 4998
+        },
+        {
+          "word": "skeleton",
+          "start": 166.6,
+          "end": 167.0,
+          "start_frame": 4998,
+          "end_frame": 5010
+        },
+        {
+          "word": "with",
+          "start": 167.0,
+          "end": 167.36,
+          "start_frame": 5010,
+          "end_frame": 5021
+        },
+        {
+          "word": "a",
+          "start": 167.36,
+          "end": 167.48,
+          "start_frame": 5021,
+          "end_frame": 5024
+        },
+        {
+          "word": "Ballista",
+          "start": 167.48,
+          "end": 167.9,
+          "start_frame": 5024,
+          "end_frame": 5037
+        },
+        {
+          "word": "bolt",
+          "start": 167.9,
+          "end": 168.16,
+          "start_frame": 5037,
+          "end_frame": 5045
+        },
+        {
+          "word": "still",
+          "start": 168.16,
+          "end": 168.7,
+          "start_frame": 5045,
+          "end_frame": 5061
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "start": 168.7,
+      "end": 169.86,
+      "start_frame": 5061,
+      "end_frame": 5096,
+      "text": "lodged in the spine.",
+      "words": [
+        {
+          "word": "lodged",
+          "start": 168.7,
+          "end": 169.18,
+          "start_frame": 5061,
+          "end_frame": 5075
+        },
+        {
+          "word": "in",
+          "start": 169.18,
+          "end": 169.46,
+          "start_frame": 5075,
+          "end_frame": 5084
+        },
+        {
+          "word": "the",
+          "start": 169.46,
+          "end": 169.54,
+          "start_frame": 5084,
+          "end_frame": 5086
+        },
+        {
+          "word": "spine.",
+          "start": 169.54,
+          "end": 169.86,
+          "start_frame": 5086,
+          "end_frame": 5096
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 170.66,
+      "end": 174.74,
+      "start_frame": 5120,
+      "end_frame": 5242,
+      "text": "But the weapon that won most of Rome's wars wasn't a weapon at all.",
+      "words": [
+        {
+          "word": "But",
+          "start": 170.66,
+          "end": 170.78,
+          "start_frame": 5120,
+          "end_frame": 5123
+        },
+        {
+          "word": "the",
+          "start": 170.78,
+          "end": 170.92,
+          "start_frame": 5123,
+          "end_frame": 5128
+        },
+        {
+          "word": "weapon",
+          "start": 170.92,
+          "end": 171.2,
+          "start_frame": 5128,
+          "end_frame": 5136
+        },
+        {
+          "word": "that",
+          "start": 171.2,
+          "end": 171.48,
+          "start_frame": 5136,
+          "end_frame": 5144
+        },
+        {
+          "word": "won",
+          "start": 171.48,
+          "end": 171.68,
+          "start_frame": 5144,
+          "end_frame": 5150
+        },
+        {
+          "word": "most",
+          "start": 171.68,
+          "end": 172.1,
+          "start_frame": 5150,
+          "end_frame": 5163
+        },
+        {
+          "word": "of",
+          "start": 172.1,
+          "end": 172.24,
+          "start_frame": 5163,
+          "end_frame": 5167
+        },
+        {
+          "word": "Rome's",
+          "start": 172.24,
+          "end": 172.7,
+          "start_frame": 5167,
+          "end_frame": 5181
+        },
+        {
+          "word": "wars",
+          "start": 172.7,
+          "end": 172.96,
+          "start_frame": 5181,
+          "end_frame": 5189
+        },
+        {
+          "word": "wasn't",
+          "start": 172.96,
+          "end": 174.0,
+          "start_frame": 5189,
+          "end_frame": 5220
+        },
+        {
+          "word": "a",
+          "start": 174.0,
+          "end": 174.06,
+          "start_frame": 5220,
+          "end_frame": 5222
+        },
+        {
+          "word": "weapon",
+          "start": 174.06,
+          "end": 174.38,
+          "start_frame": 5222,
+          "end_frame": 5231
+        },
+        {
+          "word": "at",
+          "start": 174.38,
+          "end": 174.56,
+          "start_frame": 5231,
+          "end_frame": 5237
+        },
+        {
+          "word": "all.",
+          "start": 174.56,
+          "end": 174.74,
+          "start_frame": 5237,
+          "end_frame": 5242
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 175.48,
+      "end": 176.72,
+      "start_frame": 5264,
+      "end_frame": 5302,
+      "text": "It was a shovel.",
+      "words": [
+        {
+          "word": "It",
+          "start": 175.48,
+          "end": 175.56,
+          "start_frame": 5264,
+          "end_frame": 5267
+        },
+        {
+          "word": "was",
+          "start": 175.56,
+          "end": 175.8,
+          "start_frame": 5267,
+          "end_frame": 5274
+        },
+        {
+          "word": "a",
+          "start": 175.8,
+          "end": 176.42,
+          "start_frame": 5274,
+          "end_frame": 5293
+        },
+        {
+          "word": "shovel.",
+          "start": 176.42,
+          "end": 176.72,
+          "start_frame": 5293,
+          "end_frame": 5302
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 177.62,
+      "end": 182.88,
+      "start_frame": 5329,
+      "end_frame": 5486,
+      "text": "At Elysia, Caesar was trapped between a city and a huge relief army.",
+      "words": [
+        {
+          "word": "At",
+          "start": 177.62,
+          "end": 177.84,
+          "start_frame": 5329,
+          "end_frame": 5335
+        },
+        {
+          "word": "Elysia,",
+          "start": 177.84,
+          "end": 178.38,
+          "start_frame": 5335,
+          "end_frame": 5351
+        },
+        {
+          "word": "Caesar",
+          "start": 178.76,
+          "end": 179.08,
+          "start_frame": 5363,
+          "end_frame": 5372
+        },
+        {
+          "word": "was",
+          "start": 179.08,
+          "end": 179.46,
+          "start_frame": 5372,
+          "end_frame": 5384
+        },
+        {
+          "word": "trapped",
+          "start": 179.46,
+          "end": 179.78,
+          "start_frame": 5384,
+          "end_frame": 5393
+        },
+        {
+          "word": "between",
+          "start": 179.78,
+          "end": 180.34,
+          "start_frame": 5393,
+          "end_frame": 5410
+        },
+        {
+          "word": "a",
+          "start": 180.34,
+          "end": 180.5,
+          "start_frame": 5410,
+          "end_frame": 5415
+        },
+        {
+          "word": "city",
+          "start": 180.5,
+          "end": 180.78,
+          "start_frame": 5415,
+          "end_frame": 5423
+        },
+        {
+          "word": "and",
+          "start": 180.78,
+          "end": 181.46,
+          "start_frame": 5423,
+          "end_frame": 5444
+        },
+        {
+          "word": "a",
+          "start": 181.46,
+          "end": 181.6,
+          "start_frame": 5444,
+          "end_frame": 5448
+        },
+        {
+          "word": "huge",
+          "start": 181.6,
+          "end": 182.02,
+          "start_frame": 5448,
+          "end_frame": 5461
+        },
+        {
+          "word": "relief",
+          "start": 182.02,
+          "end": 182.4,
+          "start_frame": 5461,
+          "end_frame": 5472
+        },
+        {
+          "word": "army.",
+          "start": 182.4,
+          "end": 182.88,
+          "start_frame": 5472,
+          "end_frame": 5486
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 183.44,
+      "end": 188.08,
+      "start_frame": 5503,
+      "end_frame": 5642,
+      "text": "So he built two walls, one facing in, one facing out,",
+      "words": [
+        {
+          "word": "So",
+          "start": 183.38,
+          "end": 183.7,
+          "start_frame": 5501,
+          "end_frame": 5511
+        },
+        {
+          "word": "he",
+          "start": 183.7,
+          "end": 183.84,
+          "start_frame": 5511,
+          "end_frame": 5515
+        },
+        {
+          "word": "built",
+          "start": 183.84,
+          "end": 184.08,
+          "start_frame": 5515,
+          "end_frame": 5522
+        },
+        {
+          "word": "two",
+          "start": 184.08,
+          "end": 184.48,
+          "start_frame": 5522,
+          "end_frame": 5534
+        },
+        {
+          "word": "walls,",
+          "start": 184.48,
+          "end": 184.86,
+          "start_frame": 5534,
+          "end_frame": 5546
+        },
+        {
+          "word": "one",
+          "start": 185.34,
+          "end": 185.64,
+          "start_frame": 5560,
+          "end_frame": 5569
+        },
+        {
+          "word": "facing",
+          "start": 185.64,
+          "end": 186.02,
+          "start_frame": 5569,
+          "end_frame": 5581
+        },
+        {
+          "word": "in,",
+          "start": 186.02,
+          "end": 186.46,
+          "start_frame": 5581,
+          "end_frame": 5594
+        },
+        {
+          "word": "one",
+          "start": 186.96,
+          "end": 187.22,
+          "start_frame": 5609,
+          "end_frame": 5617
+        },
+        {
+          "word": "facing",
+          "start": 187.22,
+          "end": 187.7,
+          "start_frame": 5617,
+          "end_frame": 5631
+        },
+        {
+          "word": "out,",
+          "start": 187.7,
+          "end": 188.08,
+          "start_frame": 5631,
+          "end_frame": 5642
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 188.56,
+      "end": 191.08,
+      "start_frame": 5657,
+      "end_frame": 5732,
+      "text": "studded with pits and sharpened stakes.",
+      "words": [
+        {
+          "word": "studded",
+          "start": 188.56,
+          "end": 189.04,
+          "start_frame": 5657,
+          "end_frame": 5671
+        },
+        {
+          "word": "with",
+          "start": 189.04,
+          "end": 189.22,
+          "start_frame": 5671,
+          "end_frame": 5677
+        },
+        {
+          "word": "pits",
+          "start": 189.22,
+          "end": 189.54,
+          "start_frame": 5677,
+          "end_frame": 5686
+        },
+        {
+          "word": "and",
+          "start": 189.54,
+          "end": 190.2,
+          "start_frame": 5686,
+          "end_frame": 5706
+        },
+        {
+          "word": "sharpened",
+          "start": 190.2,
+          "end": 190.74,
+          "start_frame": 5706,
+          "end_frame": 5722
+        },
+        {
+          "word": "stakes.",
+          "start": 190.74,
+          "end": 191.08,
+          "start_frame": 5722,
+          "end_frame": 5732
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "start": 191.9,
+      "end": 195.24,
+      "start_frame": 5757,
+      "end_frame": 5857,
+      "text": "He surrounded the enemy, and he fenced himself in too.",
+      "words": [
+        {
+          "word": "He",
+          "start": 191.9,
+          "end": 192.04,
+          "start_frame": 5757,
+          "end_frame": 5761
+        },
+        {
+          "word": "surrounded",
+          "start": 192.04,
+          "end": 192.4,
+          "start_frame": 5761,
+          "end_frame": 5772
+        },
+        {
+          "word": "the",
+          "start": 192.4,
+          "end": 192.78,
+          "start_frame": 5772,
+          "end_frame": 5783
+        },
+        {
+          "word": "enemy,",
+          "start": 192.78,
+          "end": 192.98,
+          "start_frame": 5783,
+          "end_frame": 5789
+        },
+        {
+          "word": "and",
+          "start": 193.64,
+          "end": 193.74,
+          "start_frame": 5809,
+          "end_frame": 5812
+        },
+        {
+          "word": "he",
+          "start": 193.74,
+          "end": 193.84,
+          "start_frame": 5812,
+          "end_frame": 5815
+        },
+        {
+          "word": "fenced",
+          "start": 193.84,
+          "end": 194.22,
+          "start_frame": 5815,
+          "end_frame": 5827
+        },
+        {
+          "word": "himself",
+          "start": 194.22,
+          "end": 194.64,
+          "start_frame": 5827,
+          "end_frame": 5839
+        },
+        {
+          "word": "in",
+          "start": 194.64,
+          "end": 194.92,
+          "start_frame": 5839,
+          "end_frame": 5848
+        },
+        {
+          "word": "too.",
+          "start": 194.92,
+          "end": 195.24,
+          "start_frame": 5848,
+          "end_frame": 5857
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "start": 196.2,
+      "end": 201.42,
+      "start_frame": 5886,
+      "end_frame": 6043,
+      "text": "At Masada, the rebels sat on a cliff top fortress that no ram could reach.",
+      "words": [
+        {
+          "word": "At",
+          "start": 196.2,
+          "end": 196.36,
+          "start_frame": 5886,
+          "end_frame": 5891
+        },
+        {
+          "word": "Masada,",
+          "start": 196.36,
+          "end": 196.9,
+          "start_frame": 5891,
+          "end_frame": 5907
+        },
+        {
+          "word": "the",
+          "start": 197.4,
+          "end": 197.56,
+          "start_frame": 5922,
+          "end_frame": 5927
+        },
+        {
+          "word": "rebels",
+          "start": 197.56,
+          "end": 197.78,
+          "start_frame": 5927,
+          "end_frame": 5933
+        },
+        {
+          "word": "sat",
+          "start": 197.78,
+          "end": 198.26,
+          "start_frame": 5933,
+          "end_frame": 5948
+        },
+        {
+          "word": "on",
+          "start": 198.26,
+          "end": 198.52,
+          "start_frame": 5948,
+          "end_frame": 5956
+        },
+        {
+          "word": "a",
+          "start": 198.52,
+          "end": 198.6,
+          "start_frame": 5956,
+          "end_frame": 5958
+        },
+        {
+          "word": "cliff",
+          "start": 198.6,
+          "end": 198.82,
+          "start_frame": 5958,
+          "end_frame": 5965
+        },
+        {
+          "word": "top",
+          "start": 198.82,
+          "end": 199.12,
+          "start_frame": 5965,
+          "end_frame": 5974
+        },
+        {
+          "word": "fortress",
+          "start": 199.12,
+          "end": 199.52,
+          "start_frame": 5974,
+          "end_frame": 5986
+        },
+        {
+          "word": "that",
+          "start": 199.52,
+          "end": 200.3,
+          "start_frame": 5986,
+          "end_frame": 6009
+        },
+        {
+          "word": "no",
+          "start": 200.3,
+          "end": 200.56,
+          "start_frame": 6009,
+          "end_frame": 6017
+        },
+        {
+          "word": "ram",
+          "start": 200.56,
+          "end": 200.88,
+          "start_frame": 6017,
+          "end_frame": 6026
+        },
+        {
+          "word": "could",
+          "start": 200.88,
+          "end": 201.2,
+          "start_frame": 6026,
+          "end_frame": 6036
+        },
+        {
+          "word": "reach.",
+          "start": 201.2,
+          "end": 201.42,
+          "start_frame": 6036,
+          "end_frame": 6043
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "start": 202.22,
+      "end": 204.22,
+      "start_frame": 6067,
+      "end_frame": 6127,
+      "text": "So Rome did what it always did.",
+      "words": [
+        {
+          "word": "So",
+          "start": 202.22,
+          "end": 202.32,
+          "start_frame": 6067,
+          "end_frame": 6070
+        },
+        {
+          "word": "Rome",
+          "start": 202.32,
+          "end": 202.58,
+          "start_frame": 6070,
+          "end_frame": 6077
+        },
+        {
+          "word": "did",
+          "start": 202.58,
+          "end": 203.02,
+          "start_frame": 6077,
+          "end_frame": 6091
+        },
+        {
+          "word": "what",
+          "start": 203.02,
+          "end": 203.28,
+          "start_frame": 6091,
+          "end_frame": 6098
+        },
+        {
+          "word": "it",
+          "start": 203.28,
+          "end": 203.4,
+          "start_frame": 6098,
+          "end_frame": 6102
+        },
+        {
+          "word": "always",
+          "start": 203.4,
+          "end": 203.7,
+          "start_frame": 6102,
+          "end_frame": 6111
+        },
+        {
+          "word": "did.",
+          "start": 203.7,
+          "end": 204.22,
+          "start_frame": 6111,
+          "end_frame": 6127
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "start": 204.92,
+      "end": 205.24,
+      "start_frame": 6148,
+      "end_frame": 6157,
+      "text": "It dug.",
+      "words": [
+        {
+          "word": "It",
+          "start": 204.92,
+          "end": 204.98,
+          "start_frame": 6148,
+          "end_frame": 6149
+        },
+        {
+          "word": "dug.",
+          "start": 204.98,
+          "end": 205.24,
+          "start_frame": 6149,
+          "end_frame": 6157
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "start": 206.44,
+      "end": 210.56,
+      "start_frame": 6193,
+      "end_frame": 6317,
+      "text": "Basket by basket, it heaped up a ramp until the walls were within reach.",
+      "words": [
+        {
+          "word": "Basket",
+          "start": 206.44,
+          "end": 206.44,
+          "start_frame": 6193,
+          "end_frame": 6193
+        },
+        {
+          "word": "by",
+          "start": 206.44,
+          "end": 206.7,
+          "start_frame": 6193,
+          "end_frame": 6201
+        },
+        {
+          "word": "basket,",
+          "start": 206.7,
+          "end": 207.12,
+          "start_frame": 6201,
+          "end_frame": 6214
+        },
+        {
+          "word": "it",
+          "start": 207.58,
+          "end": 207.78,
+          "start_frame": 6227,
+          "end_frame": 6233
+        },
+        {
+          "word": "heaped",
+          "start": 207.78,
+          "end": 208.08,
+          "start_frame": 6233,
+          "end_frame": 6242
+        },
+        {
+          "word": "up",
+          "start": 208.08,
+          "end": 208.22,
+          "start_frame": 6242,
+          "end_frame": 6247
+        },
+        {
+          "word": "a",
+          "start": 208.22,
+          "end": 208.36,
+          "start_frame": 6247,
+          "end_frame": 6251
+        },
+        {
+          "word": "ramp",
+          "start": 208.36,
+          "end": 208.58,
+          "start_frame": 6251,
+          "end_frame": 6257
+        },
+        {
+          "word": "until",
+          "start": 208.58,
+          "end": 209.1,
+          "start_frame": 6257,
+          "end_frame": 6273
+        },
+        {
+          "word": "the",
+          "start": 209.1,
+          "end": 209.36,
+          "start_frame": 6273,
+          "end_frame": 6281
+        },
+        {
+          "word": "walls",
+          "start": 209.36,
+          "end": 209.66,
+          "start_frame": 6281,
+          "end_frame": 6290
+        },
+        {
+          "word": "were",
+          "start": 209.66,
+          "end": 210.0,
+          "start_frame": 6290,
+          "end_frame": 6300
+        },
+        {
+          "word": "within",
+          "start": 210.0,
+          "end": 210.32,
+          "start_frame": 6300,
+          "end_frame": 6310
+        },
+        {
+          "word": "reach.",
+          "start": 210.32,
+          "end": 210.56,
+          "start_frame": 6310,
+          "end_frame": 6317
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "start": 210.56,
+      "end": 216.8,
+      "start_frame": 6317,
+      "end_frame": 6504,
+      "text": "Up in Scotland, at a fort called Inch Tuthil, Rome gave up and marched away.",
+      "words": [
+        {
+          "word": "Up",
+          "start": 210.56,
+          "end": 211.12,
+          "start_frame": 6317,
+          "end_frame": 6334
+        },
+        {
+          "word": "in",
+          "start": 211.12,
+          "end": 211.7,
+          "start_frame": 6334,
+          "end_frame": 6351
+        },
+        {
+          "word": "Scotland,",
+          "start": 211.7,
+          "end": 212.0,
+          "start_frame": 6351,
+          "end_frame": 6360
+        },
+        {
+          "word": "at",
+          "start": 212.64,
+          "end": 212.76,
+          "start_frame": 6379,
+          "end_frame": 6383
+        },
+        {
+          "word": "a",
+          "start": 212.76,
+          "end": 212.82,
+          "start_frame": 6383,
+          "end_frame": 6385
+        },
+        {
+          "word": "fort",
+          "start": 212.82,
+          "end": 213.12,
+          "start_frame": 6385,
+          "end_frame": 6394
+        },
+        {
+          "word": "called",
+          "start": 213.12,
+          "end": 213.52,
+          "start_frame": 6394,
+          "end_frame": 6406
+        },
+        {
+          "word": "Inch",
+          "start": 213.52,
+          "end": 213.98,
+          "start_frame": 6406,
+          "end_frame": 6419
+        },
+        {
+          "word": "Tuthil,",
+          "start": 213.98,
+          "end": 214.42,
+          "start_frame": 6419,
+          "end_frame": 6433
+        },
+        {
+          "word": "Rome",
+          "start": 214.92,
+          "end": 215.1,
+          "start_frame": 6448,
+          "end_frame": 6453
+        },
+        {
+          "word": "gave",
+          "start": 215.1,
+          "end": 215.46,
+          "start_frame": 6453,
+          "end_frame": 6464
+        },
+        {
+          "word": "up",
+          "start": 215.46,
+          "end": 215.74,
+          "start_frame": 6464,
+          "end_frame": 6472
+        },
+        {
+          "word": "and",
+          "start": 215.74,
+          "end": 216.16,
+          "start_frame": 6472,
+          "end_frame": 6485
+        },
+        {
+          "word": "marched",
+          "start": 216.16,
+          "end": 216.4,
+          "start_frame": 6485,
+          "end_frame": 6492
+        },
+        {
+          "word": "away.",
+          "start": 216.4,
+          "end": 216.8,
+          "start_frame": 6492,
+          "end_frame": 6504
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "start": 217.48,
+      "end": 223.38,
+      "start_frame": 6524,
+      "end_frame": 6701,
+      "text": "But before leaving, the soldiers buried nearly a million iron nails in a pit",
+      "words": [
+        {
+          "word": "But",
+          "start": 217.48,
+          "end": 217.82,
+          "start_frame": 6524,
+          "end_frame": 6535
+        },
+        {
+          "word": "before",
+          "start": 217.82,
+          "end": 218.24,
+          "start_frame": 6535,
+          "end_frame": 6547
+        },
+        {
+          "word": "leaving,",
+          "start": 218.24,
+          "end": 218.96,
+          "start_frame": 6547,
+          "end_frame": 6569
+        },
+        {
+          "word": "the",
+          "start": 219.42,
+          "end": 219.54,
+          "start_frame": 6583,
+          "end_frame": 6586
+        },
+        {
+          "word": "soldiers",
+          "start": 219.54,
+          "end": 219.92,
+          "start_frame": 6586,
+          "end_frame": 6598
+        },
+        {
+          "word": "buried",
+          "start": 219.92,
+          "end": 220.38,
+          "start_frame": 6598,
+          "end_frame": 6611
+        },
+        {
+          "word": "nearly",
+          "start": 220.38,
+          "end": 220.96,
+          "start_frame": 6611,
+          "end_frame": 6629
+        },
+        {
+          "word": "a",
+          "start": 220.96,
+          "end": 221.38,
+          "start_frame": 6629,
+          "end_frame": 6641
+        },
+        {
+          "word": "million",
+          "start": 221.38,
+          "end": 221.76,
+          "start_frame": 6641,
+          "end_frame": 6653
+        },
+        {
+          "word": "iron",
+          "start": 221.76,
+          "end": 222.28,
+          "start_frame": 6653,
+          "end_frame": 6668
+        },
+        {
+          "word": "nails",
+          "start": 222.28,
+          "end": 222.74,
+          "start_frame": 6668,
+          "end_frame": 6682
+        },
+        {
+          "word": "in",
+          "start": 222.74,
+          "end": 223.06,
+          "start_frame": 6682,
+          "end_frame": 6692
+        },
+        {
+          "word": "a",
+          "start": 223.06,
+          "end": 223.14,
+          "start_frame": 6692,
+          "end_frame": 6694
+        },
+        {
+          "word": "pit",
+          "start": 223.14,
+          "end": 223.38,
+          "start_frame": 6694,
+          "end_frame": 6701
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "start": 223.38,
+      "end": 226.18,
+      "start_frame": 6701,
+      "end_frame": 6785,
+      "text": "so that no enemy could ever use them.",
+      "words": [
+        {
+          "word": "so",
+          "start": 223.38,
+          "end": 224.04,
+          "start_frame": 6701,
+          "end_frame": 6721
+        },
+        {
+          "word": "that",
+          "start": 224.04,
+          "end": 224.2,
+          "start_frame": 6721,
+          "end_frame": 6726
+        },
+        {
+          "word": "no",
+          "start": 224.2,
+          "end": 224.46,
+          "start_frame": 6726,
+          "end_frame": 6734
+        },
+        {
+          "word": "enemy",
+          "start": 224.46,
+          "end": 224.92,
+          "start_frame": 6734,
+          "end_frame": 6748
+        },
+        {
+          "word": "could",
+          "start": 224.92,
+          "end": 225.2,
+          "start_frame": 6748,
+          "end_frame": 6756
+        },
+        {
+          "word": "ever",
+          "start": 225.2,
+          "end": 225.52,
+          "start_frame": 6756,
+          "end_frame": 6766
+        },
+        {
+          "word": "use",
+          "start": 225.52,
+          "end": 225.92,
+          "start_frame": 6766,
+          "end_frame": 6778
+        },
+        {
+          "word": "them.",
+          "start": 225.92,
+          "end": 226.18,
+          "start_frame": 6778,
+          "end_frame": 6785
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "start": 226.84,
+      "end": 232.72,
+      "start_frame": 6805,
+      "end_frame": 6982,
+      "text": "Copy it, improve it, write it down, and when it stops working, drop it.",
+      "words": [
+        {
+          "word": "Copy",
+          "start": 226.84,
+          "end": 227.2,
+          "start_frame": 6805,
+          "end_frame": 6816
+        },
+        {
+          "word": "it,",
+          "start": 227.2,
+          "end": 227.44,
+          "start_frame": 6816,
+          "end_frame": 6823
+        },
+        {
+          "word": "improve",
+          "start": 227.88,
+          "end": 228.16,
+          "start_frame": 6836,
+          "end_frame": 6845
+        },
+        {
+          "word": "it,",
+          "start": 228.16,
+          "end": 228.58,
+          "start_frame": 6845,
+          "end_frame": 6857
+        },
+        {
+          "word": "write",
+          "start": 229.06,
+          "end": 229.22,
+          "start_frame": 6872,
+          "end_frame": 6877
+        },
+        {
+          "word": "it",
+          "start": 229.22,
+          "end": 229.42,
+          "start_frame": 6877,
+          "end_frame": 6883
+        },
+        {
+          "word": "down,",
+          "start": 229.42,
+          "end": 229.74,
+          "start_frame": 6883,
+          "end_frame": 6892
+        },
+        {
+          "word": "and",
+          "start": 230.22,
+          "end": 230.52,
+          "start_frame": 6907,
+          "end_frame": 6916
+        },
+        {
+          "word": "when",
+          "start": 230.52,
+          "end": 230.68,
+          "start_frame": 6916,
+          "end_frame": 6920
+        },
+        {
+          "word": "it",
+          "start": 230.68,
+          "end": 230.82,
+          "start_frame": 6920,
+          "end_frame": 6925
+        },
+        {
+          "word": "stops",
+          "start": 230.82,
+          "end": 231.1,
+          "start_frame": 6925,
+          "end_frame": 6933
+        },
+        {
+          "word": "working,",
+          "start": 231.1,
+          "end": 231.64,
+          "start_frame": 6933,
+          "end_frame": 6949
+        },
+        {
+          "word": "drop",
+          "start": 232.24,
+          "end": 232.46,
+          "start_frame": 6967,
+          "end_frame": 6974
+        },
+        {
+          "word": "it.",
+          "start": 232.46,
+          "end": 232.72,
+          "start_frame": 6974,
+          "end_frame": 6982
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "start": 233.66,
+      "end": 237.7,
+      "start_frame": 7010,
+      "end_frame": 7131,
+      "text": "Rome did all of it, including the last part, to itself.",
+      "words": [
+        {
+          "word": "Rome",
+          "start": 233.66,
+          "end": 233.66,
+          "start_frame": 7010,
+          "end_frame": 7010
+        },
+        {
+          "word": "did",
+          "start": 233.66,
+          "end": 234.0,
+          "start_frame": 7010,
+          "end_frame": 7020
+        },
+        {
+          "word": "all",
+          "start": 234.0,
+          "end": 234.34,
+          "start_frame": 7020,
+          "end_frame": 7030
+        },
+        {
+          "word": "of",
+          "start": 234.34,
+          "end": 234.5,
+          "start_frame": 7030,
+          "end_frame": 7035
+        },
+        {
+          "word": "it,",
+          "start": 234.5,
+          "end": 234.68,
+          "start_frame": 7035,
+          "end_frame": 7040
+        },
+        {
+          "word": "including",
+          "start": 235.08,
+          "end": 235.56,
+          "start_frame": 7052,
+          "end_frame": 7067
+        },
+        {
+          "word": "the",
+          "start": 235.56,
+          "end": 235.9,
+          "start_frame": 7067,
+          "end_frame": 7077
+        },
+        {
+          "word": "last",
+          "start": 235.9,
+          "end": 236.18,
+          "start_frame": 7077,
+          "end_frame": 7085
+        },
+        {
+          "word": "part,",
+          "start": 236.18,
+          "end": 236.56,
+          "start_frame": 7085,
+          "end_frame": 7097
+        },
+        {
+          "word": "to",
+          "start": 237.04,
+          "end": 237.28,
+          "start_frame": 7111,
+          "end_frame": 7118
+        },
+        {
+          "word": "itself.",
+          "start": 237.28,
+          "end": 237.7,
+          "start_frame": 7118,
+          "end_frame": 7131
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Rome",
+      "start": 0.0,
+      "end": 0.46,
+      "start_frame": 0,
+      "end_frame": 14
+    },
+    {
+      "word": "had",
+      "start": 0.46,
+      "end": 0.82,
+      "start_frame": 14,
+      "end_frame": 25
+    },
+    {
+      "word": "one",
+      "start": 0.82,
+      "end": 1.14,
+      "start_frame": 25,
+      "end_frame": 34
+    },
+    {
+      "word": "rule,",
+      "start": 1.14,
+      "end": 1.52,
+      "start_frame": 34,
+      "end_frame": 46
+    },
+    {
+      "word": "and",
+      "start": 2.06,
+      "end": 2.26,
+      "start_frame": 62,
+      "end_frame": 68
+    },
+    {
+      "word": "it",
+      "start": 2.26,
+      "end": 2.36,
+      "start_frame": 68,
+      "end_frame": 71
+    },
+    {
+      "word": "was",
+      "start": 2.36,
+      "end": 2.48,
+      "start_frame": 71,
+      "end_frame": 74
+    },
+    {
+      "word": "never",
+      "start": 2.48,
+      "end": 2.84,
+      "start_frame": 74,
+      "end_frame": 85
+    },
+    {
+      "word": "carved",
+      "start": 2.84,
+      "end": 3.26,
+      "start_frame": 85,
+      "end_frame": 98
+    },
+    {
+      "word": "on",
+      "start": 3.26,
+      "end": 3.62,
+      "start_frame": 98,
+      "end_frame": 109
+    },
+    {
+      "word": "a",
+      "start": 3.62,
+      "end": 3.72,
+      "start_frame": 109,
+      "end_frame": 112
+    },
+    {
+      "word": "single",
+      "start": 3.72,
+      "end": 4.0,
+      "start_frame": 112,
+      "end_frame": 120
+    },
+    {
+      "word": "wall.",
+      "start": 4.0,
+      "end": 4.5,
+      "start_frame": 120,
+      "end_frame": 135
+    },
+    {
+      "word": "Copy",
+      "start": 4.98,
+      "end": 5.36,
+      "start_frame": 149,
+      "end_frame": 161
+    },
+    {
+      "word": "it,",
+      "start": 5.36,
+      "end": 5.58,
+      "start_frame": 161,
+      "end_frame": 167
+    },
+    {
+      "word": "improve",
+      "start": 5.96,
+      "end": 6.28,
+      "start_frame": 179,
+      "end_frame": 188
+    },
+    {
+      "word": "it,",
+      "start": 6.28,
+      "end": 6.68,
+      "start_frame": 188,
+      "end_frame": 200
+    },
+    {
+      "word": "write",
+      "start": 7.02,
+      "end": 7.26,
+      "start_frame": 211,
+      "end_frame": 218
+    },
+    {
+      "word": "it",
+      "start": 7.26,
+      "end": 7.46,
+      "start_frame": 218,
+      "end_frame": 224
+    },
+    {
+      "word": "down.",
+      "start": 7.46,
+      "end": 7.8,
+      "start_frame": 224,
+      "end_frame": 234
+    },
+    {
+      "word": "And",
+      "start": 8.46,
+      "end": 8.48,
+      "start_frame": 254,
+      "end_frame": 254
+    },
+    {
+      "word": "the",
+      "start": 8.48,
+      "end": 8.6,
+      "start_frame": 254,
+      "end_frame": 258
+    },
+    {
+      "word": "moment",
+      "start": 8.6,
+      "end": 8.92,
+      "start_frame": 258,
+      "end_frame": 268
+    },
+    {
+      "word": "it",
+      "start": 8.92,
+      "end": 9.12,
+      "start_frame": 268,
+      "end_frame": 274
+    },
+    {
+      "word": "stops",
+      "start": 9.12,
+      "end": 9.44,
+      "start_frame": 274,
+      "end_frame": 283
+    },
+    {
+      "word": "working,",
+      "start": 9.44,
+      "end": 9.92,
+      "start_frame": 283,
+      "end_frame": 298
+    },
+    {
+      "word": "throw",
+      "start": 10.34,
+      "end": 10.76,
+      "start_frame": 310,
+      "end_frame": 323
+    },
+    {
+      "word": "it",
+      "start": 10.76,
+      "end": 10.92,
+      "start_frame": 323,
+      "end_frame": 328
+    },
+    {
+      "word": "away.",
+      "start": 10.92,
+      "end": 11.2,
+      "start_frame": 328,
+      "end_frame": 336
+    },
+    {
+      "word": "Almost",
+      "start": 11.96,
+      "end": 12.2,
+      "start_frame": 359,
+      "end_frame": 366
+    },
+    {
+      "word": "every",
+      "start": 12.2,
+      "end": 12.7,
+      "start_frame": 366,
+      "end_frame": 381
+    },
+    {
+      "word": "deadly",
+      "start": 12.7,
+      "end": 13.18,
+      "start_frame": 381,
+      "end_frame": 395
+    },
+    {
+      "word": "weapon",
+      "start": 13.18,
+      "end": 13.72,
+      "start_frame": 395,
+      "end_frame": 412
+    },
+    {
+      "word": "in",
+      "start": 13.72,
+      "end": 13.96,
+      "start_frame": 412,
+      "end_frame": 419
+    },
+    {
+      "word": "the",
+      "start": 13.96,
+      "end": 14.08,
+      "start_frame": 419,
+      "end_frame": 422
+    },
+    {
+      "word": "Roman",
+      "start": 14.08,
+      "end": 14.28,
+      "start_frame": 422,
+      "end_frame": 428
+    },
+    {
+      "word": "army",
+      "start": 14.28,
+      "end": 14.68,
+      "start_frame": 428,
+      "end_frame": 440
+    },
+    {
+      "word": "began",
+      "start": 14.68,
+      "end": 15.24,
+      "start_frame": 440,
+      "end_frame": 457
+    },
+    {
+      "word": "as",
+      "start": 15.24,
+      "end": 15.52,
+      "start_frame": 457,
+      "end_frame": 466
+    },
+    {
+      "word": "something",
+      "start": 15.52,
+      "end": 15.92,
+      "start_frame": 466,
+      "end_frame": 478
+    },
+    {
+      "word": "stolen",
+      "start": 15.92,
+      "end": 16.3,
+      "start_frame": 478,
+      "end_frame": 489
+    },
+    {
+      "word": "from",
+      "start": 16.3,
+      "end": 16.78,
+      "start_frame": 489,
+      "end_frame": 503
+    },
+    {
+      "word": "an",
+      "start": 16.78,
+      "end": 16.9,
+      "start_frame": 503,
+      "end_frame": 507
+    },
+    {
+      "word": "enemy",
+      "start": 16.9,
+      "end": 17.24,
+      "start_frame": 507,
+      "end_frame": 517
+    },
+    {
+      "word": "who",
+      "start": 17.24,
+      "end": 17.62,
+      "start_frame": 517,
+      "end_frame": 529
+    },
+    {
+      "word": "had",
+      "start": 17.62,
+      "end": 17.72,
+      "start_frame": 529,
+      "end_frame": 532
+    },
+    {
+      "word": "just",
+      "start": 17.72,
+      "end": 18.04,
+      "start_frame": 532,
+      "end_frame": 541
+    },
+    {
+      "word": "beaten",
+      "start": 18.04,
+      "end": 18.32,
+      "start_frame": 541,
+      "end_frame": 550
+    },
+    {
+      "word": "them.",
+      "start": 18.32,
+      "end": 18.64,
+      "start_frame": 550,
+      "end_frame": 559
+    },
+    {
+      "word": "Picture",
+      "start": 19.54,
+      "end": 19.92,
+      "start_frame": 586,
+      "end_frame": 598
+    },
+    {
+      "word": "a",
+      "start": 19.92,
+      "end": 20.16,
+      "start_frame": 598,
+      "end_frame": 605
+    },
+    {
+      "word": "young",
+      "start": 20.16,
+      "end": 20.4,
+      "start_frame": 605,
+      "end_frame": 612
+    },
+    {
+      "word": "recruit,",
+      "start": 20.4,
+      "end": 20.8,
+      "start_frame": 612,
+      "end_frame": 624
+    },
+    {
+      "word": "handed",
+      "start": 21.38,
+      "end": 21.66,
+      "start_frame": 641,
+      "end_frame": 650
+    },
+    {
+      "word": "his",
+      "start": 21.66,
+      "end": 22.0,
+      "start_frame": 650,
+      "end_frame": 660
+    },
+    {
+      "word": "first",
+      "start": 22.0,
+      "end": 22.32,
+      "start_frame": 660,
+      "end_frame": 670
+    },
+    {
+      "word": "spear.",
+      "start": 22.32,
+      "end": 22.8,
+      "start_frame": 670,
+      "end_frame": 684
+    },
+    {
+      "word": "It",
+      "start": 23.56,
+      "end": 23.76,
+      "start_frame": 707,
+      "end_frame": 713
+    },
+    {
+      "word": "looks",
+      "start": 23.76,
+      "end": 24.04,
+      "start_frame": 713,
+      "end_frame": 721
+    },
+    {
+      "word": "broken.",
+      "start": 24.04,
+      "end": 24.8,
+      "start_frame": 721,
+      "end_frame": 744
+    },
+    {
+      "word": "The",
+      "start": 25.44,
+      "end": 26.0,
+      "start_frame": 763,
+      "end_frame": 780
+    },
+    {
+      "word": "Roman",
+      "start": 26.0,
+      "end": 26.26,
+      "start_frame": 780,
+      "end_frame": 788
+    },
+    {
+      "word": "javelin,",
+      "start": 26.26,
+      "end": 27.06,
+      "start_frame": 788,
+      "end_frame": 812
+    },
+    {
+      "word": "the",
+      "start": 27.24,
+      "end": 27.52,
+      "start_frame": 817,
+      "end_frame": 826
+    },
+    {
+      "word": "pillum,",
+      "start": 27.52,
+      "end": 28.04,
+      "start_frame": 826,
+      "end_frame": 841
+    },
+    {
+      "word": "had",
+      "start": 28.28,
+      "end": 28.6,
+      "start_frame": 848,
+      "end_frame": 858
+    },
+    {
+      "word": "a",
+      "start": 28.6,
+      "end": 28.7,
+      "start_frame": 858,
+      "end_frame": 861
+    },
+    {
+      "word": "long,",
+      "start": 28.7,
+      "end": 29.02,
+      "start_frame": 861,
+      "end_frame": 871
+    },
+    {
+      "word": "thin",
+      "start": 29.02,
+      "end": 29.64,
+      "start_frame": 871,
+      "end_frame": 889
+    },
+    {
+      "word": "iron",
+      "start": 29.64,
+      "end": 30.08,
+      "start_frame": 889,
+      "end_frame": 902
+    },
+    {
+      "word": "neck",
+      "start": 30.08,
+      "end": 30.5,
+      "start_frame": 902,
+      "end_frame": 915
+    },
+    {
+      "word": "behind",
+      "start": 30.5,
+      "end": 30.94,
+      "start_frame": 915,
+      "end_frame": 928
+    },
+    {
+      "word": "a",
+      "start": 30.94,
+      "end": 31.18,
+      "start_frame": 928,
+      "end_frame": 935
+    },
+    {
+      "word": "small",
+      "start": 31.18,
+      "end": 31.5,
+      "start_frame": 935,
+      "end_frame": 945
+    },
+    {
+      "word": "pointed",
+      "start": 31.5,
+      "end": 32.02,
+      "start_frame": 945,
+      "end_frame": 961
+    },
+    {
+      "word": "head.",
+      "start": 32.02,
+      "end": 32.44,
+      "start_frame": 961,
+      "end_frame": 973
+    },
+    {
+      "word": "When",
+      "start": 33.18,
+      "end": 33.3,
+      "start_frame": 995,
+      "end_frame": 999
+    },
+    {
+      "word": "it",
+      "start": 33.3,
+      "end": 33.42,
+      "start_frame": 999,
+      "end_frame": 1003
+    },
+    {
+      "word": "hit",
+      "start": 33.42,
+      "end": 33.62,
+      "start_frame": 1003,
+      "end_frame": 1009
+    },
+    {
+      "word": "a",
+      "start": 33.62,
+      "end": 33.72,
+      "start_frame": 1009,
+      "end_frame": 1012
+    },
+    {
+      "word": "shield,",
+      "start": 33.72,
+      "end": 34.06,
+      "start_frame": 1012,
+      "end_frame": 1022
+    },
+    {
+      "word": "the",
+      "start": 34.58,
+      "end": 34.72,
+      "start_frame": 1037,
+      "end_frame": 1042
+    },
+    {
+      "word": "point",
+      "start": 34.72,
+      "end": 35.0,
+      "start_frame": 1042,
+      "end_frame": 1050
+    },
+    {
+      "word": "bit",
+      "start": 35.0,
+      "end": 35.32,
+      "start_frame": 1050,
+      "end_frame": 1060
+    },
+    {
+      "word": "deep,",
+      "start": 35.32,
+      "end": 35.64,
+      "start_frame": 1060,
+      "end_frame": 1069
+    },
+    {
+      "word": "and",
+      "start": 36.0,
+      "end": 36.38,
+      "start_frame": 1080,
+      "end_frame": 1091
+    },
+    {
+      "word": "the",
+      "start": 36.38,
+      "end": 36.48,
+      "start_frame": 1091,
+      "end_frame": 1094
+    },
+    {
+      "word": "thin",
+      "start": 36.48,
+      "end": 36.72,
+      "start_frame": 1094,
+      "end_frame": 1102
+    },
+    {
+      "word": "neck",
+      "start": 36.72,
+      "end": 37.24,
+      "start_frame": 1102,
+      "end_frame": 1117
+    },
+    {
+      "word": "bent.",
+      "start": 37.24,
+      "end": 37.5,
+      "start_frame": 1117,
+      "end_frame": 1125
+    },
+    {
+      "word": "For",
+      "start": 38.32,
+      "end": 38.5,
+      "start_frame": 1150,
+      "end_frame": 1155
+    },
+    {
+      "word": "one",
+      "start": 38.5,
+      "end": 38.76,
+      "start_frame": 1155,
+      "end_frame": 1163
+    },
+    {
+      "word": "second,",
+      "start": 38.76,
+      "end": 39.28,
+      "start_frame": 1163,
+      "end_frame": 1178
+    },
+    {
+      "word": "the",
+      "start": 39.74,
+      "end": 39.78,
+      "start_frame": 1192,
+      "end_frame": 1193
+    },
+    {
+      "word": "recruit",
+      "start": 39.78,
+      "end": 40.06,
+      "start_frame": 1193,
+      "end_frame": 1202
+    },
+    {
+      "word": "sees",
+      "start": 40.06,
+      "end": 40.48,
+      "start_frame": 1202,
+      "end_frame": 1214
+    },
+    {
+      "word": "it.",
+      "start": 40.48,
+      "end": 40.76,
+      "start_frame": 1214,
+      "end_frame": 1223
+    },
+    {
+      "word": "The",
+      "start": 41.3,
+      "end": 41.4,
+      "start_frame": 1239,
+      "end_frame": 1242
+    },
+    {
+      "word": "spear",
+      "start": 41.4,
+      "end": 41.66,
+      "start_frame": 1242,
+      "end_frame": 1250
+    },
+    {
+      "word": "is",
+      "start": 41.66,
+      "end": 42.04,
+      "start_frame": 1250,
+      "end_frame": 1261
+    },
+    {
+      "word": "now",
+      "start": 42.04,
+      "end": 42.28,
+      "start_frame": 1261,
+      "end_frame": 1268
+    },
+    {
+      "word": "hanging",
+      "start": 42.28,
+      "end": 42.62,
+      "start_frame": 1268,
+      "end_frame": 1279
+    },
+    {
+      "word": "off",
+      "start": 42.62,
+      "end": 42.98,
+      "start_frame": 1279,
+      "end_frame": 1289
+    },
+    {
+      "word": "the",
+      "start": 42.98,
+      "end": 43.16,
+      "start_frame": 1289,
+      "end_frame": 1295
+    },
+    {
+      "word": "enemy's",
+      "start": 43.16,
+      "end": 43.66,
+      "start_frame": 1295,
+      "end_frame": 1310
+    },
+    {
+      "word": "shield",
+      "start": 43.66,
+      "end": 43.94,
+      "start_frame": 1310,
+      "end_frame": 1318
+    },
+    {
+      "word": "like",
+      "start": 43.94,
+      "end": 44.32,
+      "start_frame": 1318,
+      "end_frame": 1330
+    },
+    {
+      "word": "dead",
+      "start": 44.32,
+      "end": 44.6,
+      "start_frame": 1330,
+      "end_frame": 1338
+    },
+    {
+      "word": "weight.",
+      "start": 44.6,
+      "end": 44.86,
+      "start_frame": 1338,
+      "end_frame": 1346
+    },
+    {
+      "word": "He",
+      "start": 45.6,
+      "end": 45.78,
+      "start_frame": 1368,
+      "end_frame": 1373
+    },
+    {
+      "word": "can't",
+      "start": 45.78,
+      "end": 46.18,
+      "start_frame": 1373,
+      "end_frame": 1385
+    },
+    {
+      "word": "throw",
+      "start": 46.18,
+      "end": 46.38,
+      "start_frame": 1385,
+      "end_frame": 1391
+    },
+    {
+      "word": "it",
+      "start": 46.38,
+      "end": 46.58,
+      "start_frame": 1391,
+      "end_frame": 1397
+    },
+    {
+      "word": "back.",
+      "start": 46.58,
+      "end": 46.86,
+      "start_frame": 1397,
+      "end_frame": 1406
+    },
+    {
+      "word": "He",
+      "start": 47.38,
+      "end": 47.48,
+      "start_frame": 1421,
+      "end_frame": 1424
+    },
+    {
+      "word": "can't",
+      "start": 47.48,
+      "end": 47.84,
+      "start_frame": 1424,
+      "end_frame": 1435
+    },
+    {
+      "word": "fight",
+      "start": 47.84,
+      "end": 48.06,
+      "start_frame": 1435,
+      "end_frame": 1442
+    },
+    {
+      "word": "with",
+      "start": 48.06,
+      "end": 48.38,
+      "start_frame": 1442,
+      "end_frame": 1451
+    },
+    {
+      "word": "it",
+      "start": 48.38,
+      "end": 48.5,
+      "start_frame": 1451,
+      "end_frame": 1455
+    },
+    {
+      "word": "dangling.",
+      "start": 48.5,
+      "end": 48.78,
+      "start_frame": 1455,
+      "end_frame": 1463
+    },
+    {
+      "word": "So",
+      "start": 49.6,
+      "end": 49.7,
+      "start_frame": 1488,
+      "end_frame": 1491
+    },
+    {
+      "word": "he",
+      "start": 49.7,
+      "end": 49.84,
+      "start_frame": 1491,
+      "end_frame": 1495
+    },
+    {
+      "word": "drops",
+      "start": 49.84,
+      "end": 50.08,
+      "start_frame": 1495,
+      "end_frame": 1502
+    },
+    {
+      "word": "the",
+      "start": 50.08,
+      "end": 50.36,
+      "start_frame": 1502,
+      "end_frame": 1511
+    },
+    {
+      "word": "shield.",
+      "start": 50.36,
+      "end": 50.58,
+      "start_frame": 1511,
+      "end_frame": 1517
+    },
+    {
+      "word": "A",
+      "start": 51.3,
+      "end": 51.62,
+      "start_frame": 1539,
+      "end_frame": 1549
+    },
+    {
+      "word": "bent",
+      "start": 51.62,
+      "end": 51.86,
+      "start_frame": 1549,
+      "end_frame": 1556
+    },
+    {
+      "word": "spear",
+      "start": 51.86,
+      "end": 52.22,
+      "start_frame": 1556,
+      "end_frame": 1567
+    },
+    {
+      "word": "in",
+      "start": 52.22,
+      "end": 52.6,
+      "start_frame": 1567,
+      "end_frame": 1578
+    },
+    {
+      "word": "a",
+      "start": 52.6,
+      "end": 52.68,
+      "start_frame": 1578,
+      "end_frame": 1580
+    },
+    {
+      "word": "museum",
+      "start": 52.68,
+      "end": 52.96,
+      "start_frame": 1580,
+      "end_frame": 1589
+    },
+    {
+      "word": "looks",
+      "start": 52.96,
+      "end": 53.48,
+      "start_frame": 1589,
+      "end_frame": 1604
+    },
+    {
+      "word": "like",
+      "start": 53.48,
+      "end": 53.76,
+      "start_frame": 1604,
+      "end_frame": 1613
+    },
+    {
+      "word": "a",
+      "start": 53.76,
+      "end": 53.82,
+      "start_frame": 1613,
+      "end_frame": 1615
+    },
+    {
+      "word": "failure.",
+      "start": 53.82,
+      "end": 54.2,
+      "start_frame": 1615,
+      "end_frame": 1626
+    },
+    {
+      "word": "It",
+      "start": 54.92,
+      "end": 55.04,
+      "start_frame": 1648,
+      "end_frame": 1651
+    },
+    {
+      "word": "was",
+      "start": 55.04,
+      "end": 55.14,
+      "start_frame": 1651,
+      "end_frame": 1654
+    },
+    {
+      "word": "built",
+      "start": 55.14,
+      "end": 55.5,
+      "start_frame": 1654,
+      "end_frame": 1665
+    },
+    {
+      "word": "to",
+      "start": 55.5,
+      "end": 55.8,
+      "start_frame": 1665,
+      "end_frame": 1674
+    },
+    {
+      "word": "bend.",
+      "start": 55.8,
+      "end": 56.08,
+      "start_frame": 1674,
+      "end_frame": 1682
+    },
+    {
+      "word": "Around",
+      "start": 56.9,
+      "end": 57.14,
+      "start_frame": 1707,
+      "end_frame": 1714
+    },
+    {
+      "word": "260",
+      "start": 57.14,
+      "end": 57.6,
+      "start_frame": 1714,
+      "end_frame": 1728
+    },
+    {
+      "word": "BC,",
+      "start": 57.6,
+      "end": 58.62,
+      "start_frame": 1728,
+      "end_frame": 1759
+    },
+    {
+      "word": "Rome",
+      "start": 59.36,
+      "end": 59.7,
+      "start_frame": 1781,
+      "end_frame": 1791
+    },
+    {
+      "word": "barely",
+      "start": 59.7,
+      "end": 60.14,
+      "start_frame": 1791,
+      "end_frame": 1804
+    },
+    {
+      "word": "had",
+      "start": 60.14,
+      "end": 60.46,
+      "start_frame": 1804,
+      "end_frame": 1814
+    },
+    {
+      "word": "ships,",
+      "start": 60.46,
+      "end": 60.74,
+      "start_frame": 1814,
+      "end_frame": 1822
+    },
+    {
+      "word": "and",
+      "start": 61.32,
+      "end": 61.48,
+      "start_frame": 1840,
+      "end_frame": 1844
+    },
+    {
+      "word": "Carthage",
+      "start": 61.48,
+      "end": 62.02,
+      "start_frame": 1844,
+      "end_frame": 1861
+    },
+    {
+      "word": "ruled",
+      "start": 62.02,
+      "end": 62.26,
+      "start_frame": 1861,
+      "end_frame": 1868
+    },
+    {
+      "word": "the",
+      "start": 62.26,
+      "end": 62.56,
+      "start_frame": 1868,
+      "end_frame": 1877
+    },
+    {
+      "word": "sea.",
+      "start": 62.56,
+      "end": 62.76,
+      "start_frame": 1877,
+      "end_frame": 1883
+    },
+    {
+      "word": "Then",
+      "start": 63.58,
+      "end": 63.94,
+      "start_frame": 1907,
+      "end_frame": 1918
+    },
+    {
+      "word": "a",
+      "start": 63.94,
+      "end": 64.2,
+      "start_frame": 1918,
+      "end_frame": 1926
+    },
+    {
+      "word": "Carthaginian",
+      "start": 64.2,
+      "end": 64.92,
+      "start_frame": 1926,
+      "end_frame": 1948
+    },
+    {
+      "word": "warship",
+      "start": 64.92,
+      "end": 65.5,
+      "start_frame": 1948,
+      "end_frame": 1965
+    },
+    {
+      "word": "ran",
+      "start": 65.5,
+      "end": 65.76,
+      "start_frame": 1965,
+      "end_frame": 1973
+    },
+    {
+      "word": "aground,",
+      "start": 65.76,
+      "end": 66.2,
+      "start_frame": 1973,
+      "end_frame": 1986
+    },
+    {
+      "word": "and",
+      "start": 66.74,
+      "end": 66.94,
+      "start_frame": 2002,
+      "end_frame": 2008
+    },
+    {
+      "word": "Rome",
+      "start": 66.94,
+      "end": 67.18,
+      "start_frame": 2008,
+      "end_frame": 2015
+    },
+    {
+      "word": "took",
+      "start": 67.18,
+      "end": 67.5,
+      "start_frame": 2015,
+      "end_frame": 2025
+    },
+    {
+      "word": "it",
+      "start": 67.5,
+      "end": 67.64,
+      "start_frame": 2025,
+      "end_frame": 2029
+    },
+    {
+      "word": "apart,",
+      "start": 67.64,
+      "end": 67.96,
+      "start_frame": 2029,
+      "end_frame": 2039
+    },
+    {
+      "word": "plank",
+      "start": 68.22,
+      "end": 68.36,
+      "start_frame": 2047,
+      "end_frame": 2051
+    },
+    {
+      "word": "by",
+      "start": 68.36,
+      "end": 68.66,
+      "start_frame": 2051,
+      "end_frame": 2060
+    },
+    {
+      "word": "plank.",
+      "start": 68.66,
+      "end": 68.94,
+      "start_frame": 2060,
+      "end_frame": 2068
+    },
+    {
+      "word": "Polybius",
+      "start": 70.06,
+      "end": 70.7,
+      "start_frame": 2102,
+      "end_frame": 2121
+    },
+    {
+      "word": "tells",
+      "start": 70.7,
+      "end": 71.02,
+      "start_frame": 2121,
+      "end_frame": 2131
+    },
+    {
+      "word": "us,",
+      "start": 71.02,
+      "end": 71.34,
+      "start_frame": 2131,
+      "end_frame": 2140
+    },
+    {
+      "word": "they",
+      "start": 71.84,
+      "end": 72.0,
+      "start_frame": 2155,
+      "end_frame": 2160
+    },
+    {
+      "word": "trained",
+      "start": 72.0,
+      "end": 72.32,
+      "start_frame": 2160,
+      "end_frame": 2170
+    },
+    {
+      "word": "rowers",
+      "start": 72.32,
+      "end": 73.06,
+      "start_frame": 2170,
+      "end_frame": 2192
+    },
+    {
+      "word": "on",
+      "start": 73.06,
+      "end": 73.34,
+      "start_frame": 2192,
+      "end_frame": 2200
+    },
+    {
+      "word": "wooden",
+      "start": 73.34,
+      "end": 73.6,
+      "start_frame": 2200,
+      "end_frame": 2208
+    },
+    {
+      "word": "benches",
+      "start": 73.6,
+      "end": 74.08,
+      "start_frame": 2208,
+      "end_frame": 2222
+    },
+    {
+      "word": "on",
+      "start": 74.08,
+      "end": 74.62,
+      "start_frame": 2222,
+      "end_frame": 2239
+    },
+    {
+      "word": "dry",
+      "start": 74.62,
+      "end": 74.86,
+      "start_frame": 2239,
+      "end_frame": 2246
+    },
+    {
+      "word": "land.",
+      "start": 74.86,
+      "end": 75.38,
+      "start_frame": 2246,
+      "end_frame": 2261
+    },
+    {
+      "word": "In",
+      "start": 75.78,
+      "end": 76.1,
+      "start_frame": 2273,
+      "end_frame": 2283
+    },
+    {
+      "word": "about",
+      "start": 76.1,
+      "end": 76.3,
+      "start_frame": 2283,
+      "end_frame": 2289
+    },
+    {
+      "word": "two",
+      "start": 76.3,
+      "end": 76.64,
+      "start_frame": 2289,
+      "end_frame": 2299
+    },
+    {
+      "word": "months,",
+      "start": 76.64,
+      "end": 76.98,
+      "start_frame": 2299,
+      "end_frame": 2309
+    },
+    {
+      "word": "they",
+      "start": 77.44,
+      "end": 77.64,
+      "start_frame": 2323,
+      "end_frame": 2329
+    },
+    {
+      "word": "had",
+      "start": 77.64,
+      "end": 77.8,
+      "start_frame": 2329,
+      "end_frame": 2334
+    },
+    {
+      "word": "a",
+      "start": 77.8,
+      "end": 77.9,
+      "start_frame": 2334,
+      "end_frame": 2337
+    },
+    {
+      "word": "fleet.",
+      "start": 77.9,
+      "end": 78.16,
+      "start_frame": 2337,
+      "end_frame": 2345
+    },
+    {
+      "word": "But",
+      "start": 78.92,
+      "end": 79.0,
+      "start_frame": 2368,
+      "end_frame": 2370
+    },
+    {
+      "word": "copying",
+      "start": 79.0,
+      "end": 79.32,
+      "start_frame": 2370,
+      "end_frame": 2380
+    },
+    {
+      "word": "wasn't",
+      "start": 79.32,
+      "end": 80.04,
+      "start_frame": 2380,
+      "end_frame": 2401
+    },
+    {
+      "word": "enough.",
+      "start": 80.04,
+      "end": 80.32,
+      "start_frame": 2401,
+      "end_frame": 2410
+    },
+    {
+      "word": "Rome",
+      "start": 80.94,
+      "end": 81.24,
+      "start_frame": 2428,
+      "end_frame": 2437
+    },
+    {
+      "word": "added",
+      "start": 81.24,
+      "end": 81.7,
+      "start_frame": 2437,
+      "end_frame": 2451
+    },
+    {
+      "word": "a",
+      "start": 81.7,
+      "end": 81.98,
+      "start_frame": 2451,
+      "end_frame": 2459
+    },
+    {
+      "word": "boarding",
+      "start": 81.98,
+      "end": 82.28,
+      "start_frame": 2459,
+      "end_frame": 2468
+    },
+    {
+      "word": "bridge",
+      "start": 82.28,
+      "end": 82.68,
+      "start_frame": 2468,
+      "end_frame": 2480
+    },
+    {
+      "word": "with",
+      "start": 82.68,
+      "end": 83.24,
+      "start_frame": 2480,
+      "end_frame": 2497
+    },
+    {
+      "word": "an",
+      "start": 83.24,
+      "end": 83.36,
+      "start_frame": 2497,
+      "end_frame": 2501
+    },
+    {
+      "word": "iron",
+      "start": 83.36,
+      "end": 83.66,
+      "start_frame": 2501,
+      "end_frame": 2510
+    },
+    {
+      "word": "spike,",
+      "start": 83.66,
+      "end": 84.12,
+      "start_frame": 2510,
+      "end_frame": 2524
+    },
+    {
+      "word": "the",
+      "start": 84.6,
+      "end": 84.8,
+      "start_frame": 2538,
+      "end_frame": 2544
+    },
+    {
+      "word": "corvus.",
+      "start": 84.8,
+      "end": 85.3,
+      "start_frame": 2544,
+      "end_frame": 2559
+    },
+    {
+      "word": "At",
+      "start": 85.84,
+      "end": 86.1,
+      "start_frame": 2575,
+      "end_frame": 2583
+    },
+    {
+      "word": "Mylay,",
+      "start": 86.1,
+      "end": 86.58,
+      "start_frame": 2583,
+      "end_frame": 2597
+    },
+    {
+      "word": "the",
+      "start": 87.06,
+      "end": 87.16,
+      "start_frame": 2612,
+      "end_frame": 2615
+    },
+    {
+      "word": "Carthaginians",
+      "start": 87.16,
+      "end": 88.0,
+      "start_frame": 2615,
+      "end_frame": 2640
+    },
+    {
+      "word": "rammed",
+      "start": 88.0,
+      "end": 88.44,
+      "start_frame": 2640,
+      "end_frame": 2653
+    },
+    {
+      "word": "in,",
+      "start": 88.44,
+      "end": 88.78,
+      "start_frame": 2653,
+      "end_frame": 2663
+    },
+    {
+      "word": "and",
+      "start": 89.26,
+      "end": 89.38,
+      "start_frame": 2678,
+      "end_frame": 2681
+    },
+    {
+      "word": "the",
+      "start": 89.38,
+      "end": 89.5,
+      "start_frame": 2681,
+      "end_frame": 2685
+    },
+    {
+      "word": "spikes",
+      "start": 89.5,
+      "end": 89.8,
+      "start_frame": 2685,
+      "end_frame": 2694
+    },
+    {
+      "word": "slammed",
+      "start": 89.8,
+      "end": 90.3,
+      "start_frame": 2694,
+      "end_frame": 2709
+    },
+    {
+      "word": "down",
+      "start": 90.3,
+      "end": 90.78,
+      "start_frame": 2709,
+      "end_frame": 2723
+    },
+    {
+      "word": "and",
+      "start": 90.78,
+      "end": 91.06,
+      "start_frame": 2723,
+      "end_frame": 2732
+    },
+    {
+      "word": "pinned",
+      "start": 91.06,
+      "end": 91.34,
+      "start_frame": 2732,
+      "end_frame": 2740
+    },
+    {
+      "word": "their",
+      "start": 91.34,
+      "end": 91.64,
+      "start_frame": 2740,
+      "end_frame": 2749
+    },
+    {
+      "word": "decks.",
+      "start": 91.64,
+      "end": 91.88,
+      "start_frame": 2749,
+      "end_frame": 2756
+    },
+    {
+      "word": "Rome",
+      "start": 92.8,
+      "end": 93.26,
+      "start_frame": 2784,
+      "end_frame": 2798
+    },
+    {
+      "word": "turned",
+      "start": 93.26,
+      "end": 93.68,
+      "start_frame": 2798,
+      "end_frame": 2810
+    },
+    {
+      "word": "a",
+      "start": 93.68,
+      "end": 94.0,
+      "start_frame": 2810,
+      "end_frame": 2820
+    },
+    {
+      "word": "sea",
+      "start": 94.0,
+      "end": 94.2,
+      "start_frame": 2820,
+      "end_frame": 2826
+    },
+    {
+      "word": "battle",
+      "start": 94.2,
+      "end": 94.6,
+      "start_frame": 2826,
+      "end_frame": 2838
+    },
+    {
+      "word": "into",
+      "start": 94.6,
+      "end": 95.08,
+      "start_frame": 2838,
+      "end_frame": 2852
+    },
+    {
+      "word": "a",
+      "start": 95.08,
+      "end": 95.26,
+      "start_frame": 2852,
+      "end_frame": 2858
+    },
+    {
+      "word": "land",
+      "start": 95.26,
+      "end": 95.5,
+      "start_frame": 2858,
+      "end_frame": 2865
+    },
+    {
+      "word": "battle.",
+      "start": 95.5,
+      "end": 95.94,
+      "start_frame": 2865,
+      "end_frame": 2878
+    },
+    {
+      "word": "The",
+      "start": 96.5,
+      "end": 96.62,
+      "start_frame": 2895,
+      "end_frame": 2899
+    },
+    {
+      "word": "one",
+      "start": 96.62,
+      "end": 96.84,
+      "start_frame": 2899,
+      "end_frame": 2905
+    },
+    {
+      "word": "kind",
+      "start": 96.84,
+      "end": 97.22,
+      "start_frame": 2905,
+      "end_frame": 2917
+    },
+    {
+      "word": "of",
+      "start": 97.22,
+      "end": 97.42,
+      "start_frame": 2917,
+      "end_frame": 2923
+    },
+    {
+      "word": "fight",
+      "start": 97.42,
+      "end": 97.74,
+      "start_frame": 2923,
+      "end_frame": 2932
+    },
+    {
+      "word": "it",
+      "start": 97.74,
+      "end": 98.28,
+      "start_frame": 2932,
+      "end_frame": 2948
+    },
+    {
+      "word": "knew",
+      "start": 98.28,
+      "end": 98.52,
+      "start_frame": 2948,
+      "end_frame": 2956
+    },
+    {
+      "word": "how",
+      "start": 98.52,
+      "end": 98.78,
+      "start_frame": 2956,
+      "end_frame": 2963
+    },
+    {
+      "word": "to",
+      "start": 98.78,
+      "end": 98.96,
+      "start_frame": 2963,
+      "end_frame": 2969
+    },
+    {
+      "word": "win.",
+      "start": 98.96,
+      "end": 99.18,
+      "start_frame": 2969,
+      "end_frame": 2975
+    },
+    {
+      "word": "The",
+      "start": 99.92,
+      "end": 100.04,
+      "start_frame": 2998,
+      "end_frame": 3001
+    },
+    {
+      "word": "sword",
+      "start": 100.04,
+      "end": 100.38,
+      "start_frame": 3001,
+      "end_frame": 3011
+    },
+    {
+      "word": "came",
+      "start": 100.38,
+      "end": 100.72,
+      "start_frame": 3011,
+      "end_frame": 3022
+    },
+    {
+      "word": "from",
+      "start": 100.72,
+      "end": 101.06,
+      "start_frame": 3022,
+      "end_frame": 3032
+    },
+    {
+      "word": "Spain.",
+      "start": 101.06,
+      "end": 101.38,
+      "start_frame": 3032,
+      "end_frame": 3041
+    },
+    {
+      "word": "Rome",
+      "start": 102.04,
+      "end": 102.4,
+      "start_frame": 3061,
+      "end_frame": 3072
+    },
+    {
+      "word": "met",
+      "start": 102.4,
+      "end": 102.86,
+      "start_frame": 3072,
+      "end_frame": 3086
+    },
+    {
+      "word": "Iberian",
+      "start": 102.86,
+      "end": 103.56,
+      "start_frame": 3086,
+      "end_frame": 3107
+    },
+    {
+      "word": "soldiers",
+      "start": 103.56,
+      "end": 103.82,
+      "start_frame": 3107,
+      "end_frame": 3115
+    },
+    {
+      "word": "in",
+      "start": 103.82,
+      "end": 104.34,
+      "start_frame": 3115,
+      "end_frame": 3130
+    },
+    {
+      "word": "the",
+      "start": 104.34,
+      "end": 104.42,
+      "start_frame": 3130,
+      "end_frame": 3133
+    },
+    {
+      "word": "Punic",
+      "start": 104.42,
+      "end": 104.82,
+      "start_frame": 3133,
+      "end_frame": 3145
+    },
+    {
+      "word": "Wars,",
+      "start": 104.82,
+      "end": 105.14,
+      "start_frame": 3145,
+      "end_frame": 3154
+    },
+    {
+      "word": "lost",
+      "start": 105.72,
+      "end": 106.12,
+      "start_frame": 3172,
+      "end_frame": 3184
+    },
+    {
+      "word": "men",
+      "start": 106.12,
+      "end": 106.5,
+      "start_frame": 3184,
+      "end_frame": 3195
+    },
+    {
+      "word": "to",
+      "start": 106.5,
+      "end": 106.78,
+      "start_frame": 3195,
+      "end_frame": 3203
+    },
+    {
+      "word": "their",
+      "start": 106.78,
+      "end": 106.92,
+      "start_frame": 3203,
+      "end_frame": 3208
+    },
+    {
+      "word": "short,",
+      "start": 106.92,
+      "end": 107.28,
+      "start_frame": 3208,
+      "end_frame": 3218
+    },
+    {
+      "word": "pointed",
+      "start": 107.56,
+      "end": 108.04,
+      "start_frame": 3227,
+      "end_frame": 3241
+    },
+    {
+      "word": "blades,",
+      "start": 108.04,
+      "end": 108.28,
+      "start_frame": 3241,
+      "end_frame": 3248
+    },
+    {
+      "word": "and",
+      "start": 108.94,
+      "end": 109.26,
+      "start_frame": 3268,
+      "end_frame": 3278
+    },
+    {
+      "word": "made",
+      "start": 109.26,
+      "end": 109.46,
+      "start_frame": 3278,
+      "end_frame": 3284
+    },
+    {
+      "word": "the",
+      "start": 109.46,
+      "end": 109.64,
+      "start_frame": 3284,
+      "end_frame": 3289
+    },
+    {
+      "word": "design",
+      "start": 109.64,
+      "end": 110.0,
+      "start_frame": 3289,
+      "end_frame": 3300
+    },
+    {
+      "word": "its",
+      "start": 110.0,
+      "end": 110.32,
+      "start_frame": 3300,
+      "end_frame": 3310
+    },
+    {
+      "word": "own.",
+      "start": 110.32,
+      "end": 110.58,
+      "start_frame": 3310,
+      "end_frame": 3317
+    },
+    {
+      "word": "Then",
+      "start": 111.32,
+      "end": 111.6,
+      "start_frame": 3340,
+      "end_frame": 3348
+    },
+    {
+      "word": "came",
+      "start": 111.6,
+      "end": 111.96,
+      "start_frame": 3348,
+      "end_frame": 3359
+    },
+    {
+      "word": "the",
+      "start": 111.96,
+      "end": 112.38,
+      "start_frame": 3359,
+      "end_frame": 3371
+    },
+    {
+      "word": "drill.",
+      "start": 112.38,
+      "end": 112.64,
+      "start_frame": 3371,
+      "end_frame": 3379
+    },
+    {
+      "word": "Vegesius",
+      "start": 113.62,
+      "end": 114.34,
+      "start_frame": 3409,
+      "end_frame": 3430
+    },
+    {
+      "word": "says",
+      "start": 114.34,
+      "end": 114.72,
+      "start_frame": 3430,
+      "end_frame": 3442
+    },
+    {
+      "word": "the",
+      "start": 114.72,
+      "end": 115.04,
+      "start_frame": 3442,
+      "end_frame": 3451
+    },
+    {
+      "word": "recruits",
+      "start": 115.04,
+      "end": 115.28,
+      "start_frame": 3451,
+      "end_frame": 3458
+    },
+    {
+      "word": "were",
+      "start": 115.28,
+      "end": 115.72,
+      "start_frame": 3458,
+      "end_frame": 3472
+    },
+    {
+      "word": "trained",
+      "start": 115.72,
+      "end": 116.1,
+      "start_frame": 3472,
+      "end_frame": 3483
+    },
+    {
+      "word": "to",
+      "start": 116.1,
+      "end": 116.48,
+      "start_frame": 3483,
+      "end_frame": 3494
+    },
+    {
+      "word": "thrust,",
+      "start": 116.48,
+      "end": 116.82,
+      "start_frame": 3494,
+      "end_frame": 3505
+    },
+    {
+      "word": "not",
+      "start": 117.58,
+      "end": 117.82,
+      "start_frame": 3527,
+      "end_frame": 3535
+    },
+    {
+      "word": "cut,",
+      "start": 117.82,
+      "end": 118.16,
+      "start_frame": 3535,
+      "end_frame": 3545
+    },
+    {
+      "word": "a",
+      "start": 118.94,
+      "end": 118.98,
+      "start_frame": 3568,
+      "end_frame": 3569
+    },
+    {
+      "word": "slash",
+      "start": 118.98,
+      "end": 119.28,
+      "start_frame": 3569,
+      "end_frame": 3578
+    },
+    {
+      "word": "rarely",
+      "start": 119.28,
+      "end": 119.8,
+      "start_frame": 3578,
+      "end_frame": 3594
+    },
+    {
+      "word": "kills,",
+      "start": 119.8,
+      "end": 120.3,
+      "start_frame": 3594,
+      "end_frame": 3609
+    },
+    {
+      "word": "a",
+      "start": 121.04,
+      "end": 121.16,
+      "start_frame": 3631,
+      "end_frame": 3635
+    },
+    {
+      "word": "few",
+      "start": 121.16,
+      "end": 121.42,
+      "start_frame": 3635,
+      "end_frame": 3643
+    },
+    {
+      "word": "inches",
+      "start": 121.42,
+      "end": 121.7,
+      "start_frame": 3643,
+      "end_frame": 3651
+    },
+    {
+      "word": "of",
+      "start": 121.7,
+      "end": 121.98,
+      "start_frame": 3651,
+      "end_frame": 3659
+    },
+    {
+      "word": "steel",
+      "start": 121.98,
+      "end": 122.24,
+      "start_frame": 3659,
+      "end_frame": 3667
+    },
+    {
+      "word": "in",
+      "start": 122.24,
+      "end": 122.58,
+      "start_frame": 3667,
+      "end_frame": 3677
+    },
+    {
+      "word": "the",
+      "start": 122.58,
+      "end": 122.68,
+      "start_frame": 3677,
+      "end_frame": 3680
+    },
+    {
+      "word": "right",
+      "start": 122.68,
+      "end": 122.88,
+      "start_frame": 3680,
+      "end_frame": 3686
+    },
+    {
+      "word": "place",
+      "start": 122.88,
+      "end": 123.26,
+      "start_frame": 3686,
+      "end_frame": 3698
+    },
+    {
+      "word": "does.",
+      "start": 123.26,
+      "end": 123.7,
+      "start_frame": 3698,
+      "end_frame": 3711
+    },
+    {
+      "word": "Short,",
+      "start": 124.4,
+      "end": 124.76,
+      "start_frame": 3732,
+      "end_frame": 3743
+    },
+    {
+      "word": "built",
+      "start": 125.26,
+      "end": 125.58,
+      "start_frame": 3758,
+      "end_frame": 3767
+    },
+    {
+      "word": "for",
+      "start": 125.58,
+      "end": 125.88,
+      "start_frame": 3767,
+      "end_frame": 3776
+    },
+    {
+      "word": "tight",
+      "start": 125.88,
+      "end": 126.16,
+      "start_frame": 3776,
+      "end_frame": 3785
+    },
+    {
+      "word": "ranks,",
+      "start": 126.16,
+      "end": 126.52,
+      "start_frame": 3785,
+      "end_frame": 3796
+    },
+    {
+      "word": "and",
+      "start": 127.26,
+      "end": 127.4,
+      "start_frame": 3818,
+      "end_frame": 3822
+    },
+    {
+      "word": "tucked",
+      "start": 127.4,
+      "end": 127.62,
+      "start_frame": 3822,
+      "end_frame": 3829
+    },
+    {
+      "word": "behind",
+      "start": 127.62,
+      "end": 128.1,
+      "start_frame": 3829,
+      "end_frame": 3843
+    },
+    {
+      "word": "a",
+      "start": 128.1,
+      "end": 128.36,
+      "start_frame": 3843,
+      "end_frame": 3851
+    },
+    {
+      "word": "huge",
+      "start": 128.36,
+      "end": 128.74,
+      "start_frame": 3851,
+      "end_frame": 3862
+    },
+    {
+      "word": "curved",
+      "start": 128.74,
+      "end": 129.18,
+      "start_frame": 3862,
+      "end_frame": 3875
+    },
+    {
+      "word": "shield,",
+      "start": 129.18,
+      "end": 129.62,
+      "start_frame": 3875,
+      "end_frame": 3889
+    },
+    {
+      "word": "lock",
+      "start": 130.34,
+      "end": 130.66,
+      "start_frame": 3910,
+      "end_frame": 3920
+    },
+    {
+      "word": "those",
+      "start": 130.66,
+      "end": 130.98,
+      "start_frame": 3920,
+      "end_frame": 3929
+    },
+    {
+      "word": "shields",
+      "start": 130.98,
+      "end": 131.3,
+      "start_frame": 3929,
+      "end_frame": 3939
+    },
+    {
+      "word": "above",
+      "start": 131.3,
+      "end": 131.66,
+      "start_frame": 3939,
+      "end_frame": 3950
+    },
+    {
+      "word": "your",
+      "start": 131.66,
+      "end": 131.94,
+      "start_frame": 3950,
+      "end_frame": 3958
+    },
+    {
+      "word": "heads,",
+      "start": 131.94,
+      "end": 132.28,
+      "start_frame": 3958,
+      "end_frame": 3968
+    },
+    {
+      "word": "and",
+      "start": 132.78,
+      "end": 133.0,
+      "start_frame": 3983,
+      "end_frame": 3990
+    },
+    {
+      "word": "you",
+      "start": 133.0,
+      "end": 133.18,
+      "start_frame": 3990,
+      "end_frame": 3995
+    },
+    {
+      "word": "get",
+      "start": 133.18,
+      "end": 133.42,
+      "start_frame": 3995,
+      "end_frame": 4003
+    },
+    {
+      "word": "the",
+      "start": 133.42,
+      "end": 133.56,
+      "start_frame": 4003,
+      "end_frame": 4007
+    },
+    {
+      "word": "testudo.",
+      "start": 133.56,
+      "end": 134.04,
+      "start_frame": 4007,
+      "end_frame": 4021
+    },
+    {
+      "word": "A",
+      "start": 134.8,
+      "end": 134.88,
+      "start_frame": 4044,
+      "end_frame": 4046
+    },
+    {
+      "word": "walking",
+      "start": 134.88,
+      "end": 135.32,
+      "start_frame": 4046,
+      "end_frame": 4060
+    },
+    {
+      "word": "roof.",
+      "start": 135.32,
+      "end": 135.72,
+      "start_frame": 4060,
+      "end_frame": 4072
+    },
+    {
+      "word": "Arrows",
+      "start": 136.52,
+      "end": 136.9,
+      "start_frame": 4096,
+      "end_frame": 4107
+    },
+    {
+      "word": "bounced",
+      "start": 136.9,
+      "end": 137.32,
+      "start_frame": 4107,
+      "end_frame": 4120
+    },
+    {
+      "word": "off",
+      "start": 137.32,
+      "end": 137.82,
+      "start_frame": 4120,
+      "end_frame": 4135
+    },
+    {
+      "word": "it",
+      "start": 137.82,
+      "end": 138.0,
+      "start_frame": 4135,
+      "end_frame": 4140
+    },
+    {
+      "word": "like",
+      "start": 138.0,
+      "end": 138.2,
+      "start_frame": 4140,
+      "end_frame": 4146
+    },
+    {
+      "word": "rain.",
+      "start": 138.2,
+      "end": 138.44,
+      "start_frame": 4146,
+      "end_frame": 4153
+    },
+    {
+      "word": "Then",
+      "start": 139.32,
+      "end": 139.6,
+      "start_frame": 4180,
+      "end_frame": 4188
+    },
+    {
+      "word": "there",
+      "start": 139.6,
+      "end": 139.94,
+      "start_frame": 4188,
+      "end_frame": 4198
+    },
+    {
+      "word": "was",
+      "start": 139.94,
+      "end": 140.12,
+      "start_frame": 4198,
+      "end_frame": 4204
+    },
+    {
+      "word": "the",
+      "start": 140.12,
+      "end": 140.28,
+      "start_frame": 4204,
+      "end_frame": 4208
+    },
+    {
+      "word": "artillery.",
+      "start": 140.28,
+      "end": 140.6,
+      "start_frame": 4208,
+      "end_frame": 4218
+    },
+    {
+      "word": "The",
+      "start": 141.5,
+      "end": 141.56,
+      "start_frame": 4245,
+      "end_frame": 4247
+    },
+    {
+      "word": "Scorpio",
+      "start": 141.56,
+      "end": 142.22,
+      "start_frame": 4247,
+      "end_frame": 4267
+    },
+    {
+      "word": "and",
+      "start": 142.22,
+      "end": 142.66,
+      "start_frame": 4267,
+      "end_frame": 4280
+    },
+    {
+      "word": "the",
+      "start": 142.66,
+      "end": 142.76,
+      "start_frame": 4280,
+      "end_frame": 4283
+    },
+    {
+      "word": "Ballista",
+      "start": 142.76,
+      "end": 143.2,
+      "start_frame": 4283,
+      "end_frame": 4296
+    },
+    {
+      "word": "used",
+      "start": 143.2,
+      "end": 143.82,
+      "start_frame": 4296,
+      "end_frame": 4315
+    },
+    {
+      "word": "twisted",
+      "start": 143.82,
+      "end": 144.18,
+      "start_frame": 4315,
+      "end_frame": 4325
+    },
+    {
+      "word": "sinew",
+      "start": 144.18,
+      "end": 144.92,
+      "start_frame": 4325,
+      "end_frame": 4348
+    },
+    {
+      "word": "rope,",
+      "start": 144.92,
+      "end": 145.18,
+      "start_frame": 4348,
+      "end_frame": 4355
+    },
+    {
+      "word": "wound",
+      "start": 145.48,
+      "end": 145.74,
+      "start_frame": 4364,
+      "end_frame": 4372
+    },
+    {
+      "word": "tight,",
+      "start": 145.74,
+      "end": 146.22,
+      "start_frame": 4372,
+      "end_frame": 4387
+    },
+    {
+      "word": "to",
+      "start": 146.68,
+      "end": 146.86,
+      "start_frame": 4400,
+      "end_frame": 4406
+    },
+    {
+      "word": "fire",
+      "start": 146.86,
+      "end": 147.16,
+      "start_frame": 4406,
+      "end_frame": 4415
+    },
+    {
+      "word": "bolts",
+      "start": 147.16,
+      "end": 147.48,
+      "start_frame": 4415,
+      "end_frame": 4424
+    },
+    {
+      "word": "across",
+      "start": 147.48,
+      "end": 147.9,
+      "start_frame": 4424,
+      "end_frame": 4437
+    },
+    {
+      "word": "hundreds",
+      "start": 147.9,
+      "end": 148.4,
+      "start_frame": 4437,
+      "end_frame": 4452
+    },
+    {
+      "word": "of",
+      "start": 148.4,
+      "end": 148.66,
+      "start_frame": 4452,
+      "end_frame": 4460
+    },
+    {
+      "word": "meters.",
+      "start": 148.66,
+      "end": 148.9,
+      "start_frame": 4460,
+      "end_frame": 4467
+    },
+    {
+      "word": "Josephus",
+      "start": 149.82,
+      "end": 150.46,
+      "start_frame": 4495,
+      "end_frame": 4514
+    },
+    {
+      "word": "describes",
+      "start": 150.46,
+      "end": 150.76,
+      "start_frame": 4514,
+      "end_frame": 4523
+    },
+    {
+      "word": "Roman",
+      "start": 150.76,
+      "end": 151.4,
+      "start_frame": 4523,
+      "end_frame": 4542
+    },
+    {
+      "word": "artillery",
+      "start": 151.4,
+      "end": 151.78,
+      "start_frame": 4542,
+      "end_frame": 4553
+    },
+    {
+      "word": "at",
+      "start": 151.78,
+      "end": 152.34,
+      "start_frame": 4553,
+      "end_frame": 4570
+    },
+    {
+      "word": "Jerusalem,",
+      "start": 152.34,
+      "end": 152.62,
+      "start_frame": 4570,
+      "end_frame": 4579
+    },
+    {
+      "word": "and",
+      "start": 153.26,
+      "end": 153.54,
+      "start_frame": 4598,
+      "end_frame": 4606
+    },
+    {
+      "word": "soldiers",
+      "start": 153.54,
+      "end": 153.96,
+      "start_frame": 4606,
+      "end_frame": 4619
+    },
+    {
+      "word": "who",
+      "start": 153.96,
+      "end": 154.28,
+      "start_frame": 4619,
+      "end_frame": 4628
+    },
+    {
+      "word": "drilled",
+      "start": 154.28,
+      "end": 154.48,
+      "start_frame": 4628,
+      "end_frame": 4634
+    },
+    {
+      "word": "with",
+      "start": 154.48,
+      "end": 154.86,
+      "start_frame": 4634,
+      "end_frame": 4646
+    },
+    {
+      "word": "it",
+      "start": 154.86,
+      "end": 155.04,
+      "start_frame": 4646,
+      "end_frame": 4651
+    },
+    {
+      "word": "until",
+      "start": 155.04,
+      "end": 155.34,
+      "start_frame": 4651,
+      "end_frame": 4660
+    },
+    {
+      "word": "it",
+      "start": 155.34,
+      "end": 155.6,
+      "start_frame": 4660,
+      "end_frame": 4668
+    },
+    {
+      "word": "was",
+      "start": 155.6,
+      "end": 155.74,
+      "start_frame": 4668,
+      "end_frame": 4672
+    },
+    {
+      "word": "a",
+      "start": 155.74,
+      "end": 155.82,
+      "start_frame": 4672,
+      "end_frame": 4675
+    },
+    {
+      "word": "reflex.",
+      "start": 155.82,
+      "end": 156.12,
+      "start_frame": 4675,
+      "end_frame": 4684
+    },
+    {
+      "word": "It",
+      "start": 156.76,
+      "end": 157.1,
+      "start_frame": 4703,
+      "end_frame": 4713
+    },
+    {
+      "word": "was",
+      "start": 157.1,
+      "end": 157.28,
+      "start_frame": 4713,
+      "end_frame": 4718
+    },
+    {
+      "word": "hauled",
+      "start": 157.28,
+      "end": 157.6,
+      "start_frame": 4718,
+      "end_frame": 4728
+    },
+    {
+      "word": "on",
+      "start": 157.6,
+      "end": 157.94,
+      "start_frame": 4728,
+      "end_frame": 4738
+    },
+    {
+      "word": "every",
+      "start": 157.94,
+      "end": 158.3,
+      "start_frame": 4738,
+      "end_frame": 4749
+    },
+    {
+      "word": "march,",
+      "start": 158.3,
+      "end": 158.7,
+      "start_frame": 4749,
+      "end_frame": 4761
+    },
+    {
+      "word": "ready",
+      "start": 159.26,
+      "end": 159.62,
+      "start_frame": 4778,
+      "end_frame": 4789
+    },
+    {
+      "word": "to",
+      "start": 159.62,
+      "end": 159.82,
+      "start_frame": 4789,
+      "end_frame": 4795
+    },
+    {
+      "word": "be",
+      "start": 159.82,
+      "end": 159.94,
+      "start_frame": 4795,
+      "end_frame": 4798
+    },
+    {
+      "word": "built",
+      "start": 159.94,
+      "end": 160.28,
+      "start_frame": 4798,
+      "end_frame": 4808
+    },
+    {
+      "word": "the",
+      "start": 160.28,
+      "end": 160.5,
+      "start_frame": 4808,
+      "end_frame": 4815
+    },
+    {
+      "word": "moment",
+      "start": 160.5,
+      "end": 160.92,
+      "start_frame": 4815,
+      "end_frame": 4828
+    },
+    {
+      "word": "the",
+      "start": 160.92,
+      "end": 161.22,
+      "start_frame": 4828,
+      "end_frame": 4837
+    },
+    {
+      "word": "army",
+      "start": 161.22,
+      "end": 161.48,
+      "start_frame": 4837,
+      "end_frame": 4844
+    },
+    {
+      "word": "stopped.",
+      "start": 161.48,
+      "end": 161.94,
+      "start_frame": 4844,
+      "end_frame": 4858
+    },
+    {
+      "word": "At",
+      "start": 162.88,
+      "end": 163.04,
+      "start_frame": 4886,
+      "end_frame": 4891
+    },
+    {
+      "word": "Maiden",
+      "start": 163.04,
+      "end": 163.26,
+      "start_frame": 4891,
+      "end_frame": 4898
+    },
+    {
+      "word": "Castle",
+      "start": 163.26,
+      "end": 163.78,
+      "start_frame": 4898,
+      "end_frame": 4913
+    },
+    {
+      "word": "in",
+      "start": 163.78,
+      "end": 164.12,
+      "start_frame": 4913,
+      "end_frame": 4924
+    },
+    {
+      "word": "England,",
+      "start": 164.12,
+      "end": 164.48,
+      "start_frame": 4924,
+      "end_frame": 4934
+    },
+    {
+      "word": "Mortimer",
+      "start": 165.08,
+      "end": 165.48,
+      "start_frame": 4952,
+      "end_frame": 4964
+    },
+    {
+      "word": "Wheeler",
+      "start": 165.48,
+      "end": 165.82,
+      "start_frame": 4964,
+      "end_frame": 4975
+    },
+    {
+      "word": "found",
+      "start": 165.82,
+      "end": 166.48,
+      "start_frame": 4975,
+      "end_frame": 4994
+    },
+    {
+      "word": "a",
+      "start": 166.48,
+      "end": 166.6,
+      "start_frame": 4994,
+      "end_frame": 4998
+    },
+    {
+      "word": "skeleton",
+      "start": 166.6,
+      "end": 167.0,
+      "start_frame": 4998,
+      "end_frame": 5010
+    },
+    {
+      "word": "with",
+      "start": 167.0,
+      "end": 167.36,
+      "start_frame": 5010,
+      "end_frame": 5021
+    },
+    {
+      "word": "a",
+      "start": 167.36,
+      "end": 167.48,
+      "start_frame": 5021,
+      "end_frame": 5024
+    },
+    {
+      "word": "Ballista",
+      "start": 167.48,
+      "end": 167.9,
+      "start_frame": 5024,
+      "end_frame": 5037
+    },
+    {
+      "word": "bolt",
+      "start": 167.9,
+      "end": 168.16,
+      "start_frame": 5037,
+      "end_frame": 5045
+    },
+    {
+      "word": "still",
+      "start": 168.16,
+      "end": 168.7,
+      "start_frame": 5045,
+      "end_frame": 5061
+    },
+    {
+      "word": "lodged",
+      "start": 168.7,
+      "end": 169.18,
+      "start_frame": 5061,
+      "end_frame": 5075
+    },
+    {
+      "word": "in",
+      "start": 169.18,
+      "end": 169.46,
+      "start_frame": 5075,
+      "end_frame": 5084
+    },
+    {
+      "word": "the",
+      "start": 169.46,
+      "end": 169.54,
+      "start_frame": 5084,
+      "end_frame": 5086
+    },
+    {
+      "word": "spine.",
+      "start": 169.54,
+      "end": 169.86,
+      "start_frame": 5086,
+      "end_frame": 5096
+    },
+    {
+      "word": "But",
+      "start": 170.66,
+      "end": 170.78,
+      "start_frame": 5120,
+      "end_frame": 5123
+    },
+    {
+      "word": "the",
+      "start": 170.78,
+      "end": 170.92,
+      "start_frame": 5123,
+      "end_frame": 5128
+    },
+    {
+      "word": "weapon",
+      "start": 170.92,
+      "end": 171.2,
+      "start_frame": 5128,
+      "end_frame": 5136
+    },
+    {
+      "word": "that",
+      "start": 171.2,
+      "end": 171.48,
+      "start_frame": 5136,
+      "end_frame": 5144
+    },
+    {
+      "word": "won",
+      "start": 171.48,
+      "end": 171.68,
+      "start_frame": 5144,
+      "end_frame": 5150
+    },
+    {
+      "word": "most",
+      "start": 171.68,
+      "end": 172.1,
+      "start_frame": 5150,
+      "end_frame": 5163
+    },
+    {
+      "word": "of",
+      "start": 172.1,
+      "end": 172.24,
+      "start_frame": 5163,
+      "end_frame": 5167
+    },
+    {
+      "word": "Rome's",
+      "start": 172.24,
+      "end": 172.7,
+      "start_frame": 5167,
+      "end_frame": 5181
+    },
+    {
+      "word": "wars",
+      "start": 172.7,
+      "end": 172.96,
+      "start_frame": 5181,
+      "end_frame": 5189
+    },
+    {
+      "word": "wasn't",
+      "start": 172.96,
+      "end": 174.0,
+      "start_frame": 5189,
+      "end_frame": 5220
+    },
+    {
+      "word": "a",
+      "start": 174.0,
+      "end": 174.06,
+      "start_frame": 5220,
+      "end_frame": 5222
+    },
+    {
+      "word": "weapon",
+      "start": 174.06,
+      "end": 174.38,
+      "start_frame": 5222,
+      "end_frame": 5231
+    },
+    {
+      "word": "at",
+      "start": 174.38,
+      "end": 174.56,
+      "start_frame": 5231,
+      "end_frame": 5237
+    },
+    {
+      "word": "all.",
+      "start": 174.56,
+      "end": 174.74,
+      "start_frame": 5237,
+      "end_frame": 5242
+    },
+    {
+      "word": "It",
+      "start": 175.48,
+      "end": 175.56,
+      "start_frame": 5264,
+      "end_frame": 5267
+    },
+    {
+      "word": "was",
+      "start": 175.56,
+      "end": 175.8,
+      "start_frame": 5267,
+      "end_frame": 5274
+    },
+    {
+      "word": "a",
+      "start": 175.8,
+      "end": 176.42,
+      "start_frame": 5274,
+      "end_frame": 5293
+    },
+    {
+      "word": "shovel.",
+      "start": 176.42,
+      "end": 176.72,
+      "start_frame": 5293,
+      "end_frame": 5302
+    },
+    {
+      "word": "At",
+      "start": 177.62,
+      "end": 177.84,
+      "start_frame": 5329,
+      "end_frame": 5335
+    },
+    {
+      "word": "Elysia,",
+      "start": 177.84,
+      "end": 178.38,
+      "start_frame": 5335,
+      "end_frame": 5351
+    },
+    {
+      "word": "Caesar",
+      "start": 178.76,
+      "end": 179.08,
+      "start_frame": 5363,
+      "end_frame": 5372
+    },
+    {
+      "word": "was",
+      "start": 179.08,
+      "end": 179.46,
+      "start_frame": 5372,
+      "end_frame": 5384
+    },
+    {
+      "word": "trapped",
+      "start": 179.46,
+      "end": 179.78,
+      "start_frame": 5384,
+      "end_frame": 5393
+    },
+    {
+      "word": "between",
+      "start": 179.78,
+      "end": 180.34,
+      "start_frame": 5393,
+      "end_frame": 5410
+    },
+    {
+      "word": "a",
+      "start": 180.34,
+      "end": 180.5,
+      "start_frame": 5410,
+      "end_frame": 5415
+    },
+    {
+      "word": "city",
+      "start": 180.5,
+      "end": 180.78,
+      "start_frame": 5415,
+      "end_frame": 5423
+    },
+    {
+      "word": "and",
+      "start": 180.78,
+      "end": 181.46,
+      "start_frame": 5423,
+      "end_frame": 5444
+    },
+    {
+      "word": "a",
+      "start": 181.46,
+      "end": 181.6,
+      "start_frame": 5444,
+      "end_frame": 5448
+    },
+    {
+      "word": "huge",
+      "start": 181.6,
+      "end": 182.02,
+      "start_frame": 5448,
+      "end_frame": 5461
+    },
+    {
+      "word": "relief",
+      "start": 182.02,
+      "end": 182.4,
+      "start_frame": 5461,
+      "end_frame": 5472
+    },
+    {
+      "word": "army.",
+      "start": 182.4,
+      "end": 182.88,
+      "start_frame": 5472,
+      "end_frame": 5486
+    },
+    {
+      "word": "So",
+      "start": 183.38,
+      "end": 183.7,
+      "start_frame": 5501,
+      "end_frame": 5511
+    },
+    {
+      "word": "he",
+      "start": 183.7,
+      "end": 183.84,
+      "start_frame": 5511,
+      "end_frame": 5515
+    },
+    {
+      "word": "built",
+      "start": 183.84,
+      "end": 184.08,
+      "start_frame": 5515,
+      "end_frame": 5522
+    },
+    {
+      "word": "two",
+      "start": 184.08,
+      "end": 184.48,
+      "start_frame": 5522,
+      "end_frame": 5534
+    },
+    {
+      "word": "walls,",
+      "start": 184.48,
+      "end": 184.86,
+      "start_frame": 5534,
+      "end_frame": 5546
+    },
+    {
+      "word": "one",
+      "start": 185.34,
+      "end": 185.64,
+      "start_frame": 5560,
+      "end_frame": 5569
+    },
+    {
+      "word": "facing",
+      "start": 185.64,
+      "end": 186.02,
+      "start_frame": 5569,
+      "end_frame": 5581
+    },
+    {
+      "word": "in,",
+      "start": 186.02,
+      "end": 186.46,
+      "start_frame": 5581,
+      "end_frame": 5594
+    },
+    {
+      "word": "one",
+      "start": 186.96,
+      "end": 187.22,
+      "start_frame": 5609,
+      "end_frame": 5617
+    },
+    {
+      "word": "facing",
+      "start": 187.22,
+      "end": 187.7,
+      "start_frame": 5617,
+      "end_frame": 5631
+    },
+    {
+      "word": "out,",
+      "start": 187.7,
+      "end": 188.08,
+      "start_frame": 5631,
+      "end_frame": 5642
+    },
+    {
+      "word": "studded",
+      "start": 188.56,
+      "end": 189.04,
+      "start_frame": 5657,
+      "end_frame": 5671
+    },
+    {
+      "word": "with",
+      "start": 189.04,
+      "end": 189.22,
+      "start_frame": 5671,
+      "end_frame": 5677
+    },
+    {
+      "word": "pits",
+      "start": 189.22,
+      "end": 189.54,
+      "start_frame": 5677,
+      "end_frame": 5686
+    },
+    {
+      "word": "and",
+      "start": 189.54,
+      "end": 190.2,
+      "start_frame": 5686,
+      "end_frame": 5706
+    },
+    {
+      "word": "sharpened",
+      "start": 190.2,
+      "end": 190.74,
+      "start_frame": 5706,
+      "end_frame": 5722
+    },
+    {
+      "word": "stakes.",
+      "start": 190.74,
+      "end": 191.08,
+      "start_frame": 5722,
+      "end_frame": 5732
+    },
+    {
+      "word": "He",
+      "start": 191.9,
+      "end": 192.04,
+      "start_frame": 5757,
+      "end_frame": 5761
+    },
+    {
+      "word": "surrounded",
+      "start": 192.04,
+      "end": 192.4,
+      "start_frame": 5761,
+      "end_frame": 5772
+    },
+    {
+      "word": "the",
+      "start": 192.4,
+      "end": 192.78,
+      "start_frame": 5772,
+      "end_frame": 5783
+    },
+    {
+      "word": "enemy,",
+      "start": 192.78,
+      "end": 192.98,
+      "start_frame": 5783,
+      "end_frame": 5789
+    },
+    {
+      "word": "and",
+      "start": 193.64,
+      "end": 193.74,
+      "start_frame": 5809,
+      "end_frame": 5812
+    },
+    {
+      "word": "he",
+      "start": 193.74,
+      "end": 193.84,
+      "start_frame": 5812,
+      "end_frame": 5815
+    },
+    {
+      "word": "fenced",
+      "start": 193.84,
+      "end": 194.22,
+      "start_frame": 5815,
+      "end_frame": 5827
+    },
+    {
+      "word": "himself",
+      "start": 194.22,
+      "end": 194.64,
+      "start_frame": 5827,
+      "end_frame": 5839
+    },
+    {
+      "word": "in",
+      "start": 194.64,
+      "end": 194.92,
+      "start_frame": 5839,
+      "end_frame": 5848
+    },
+    {
+      "word": "too.",
+      "start": 194.92,
+      "end": 195.24,
+      "start_frame": 5848,
+      "end_frame": 5857
+    },
+    {
+      "word": "At",
+      "start": 196.2,
+      "end": 196.36,
+      "start_frame": 5886,
+      "end_frame": 5891
+    },
+    {
+      "word": "Masada,",
+      "start": 196.36,
+      "end": 196.9,
+      "start_frame": 5891,
+      "end_frame": 5907
+    },
+    {
+      "word": "the",
+      "start": 197.4,
+      "end": 197.56,
+      "start_frame": 5922,
+      "end_frame": 5927
+    },
+    {
+      "word": "rebels",
+      "start": 197.56,
+      "end": 197.78,
+      "start_frame": 5927,
+      "end_frame": 5933
+    },
+    {
+      "word": "sat",
+      "start": 197.78,
+      "end": 198.26,
+      "start_frame": 5933,
+      "end_frame": 5948
+    },
+    {
+      "word": "on",
+      "start": 198.26,
+      "end": 198.52,
+      "start_frame": 5948,
+      "end_frame": 5956
+    },
+    {
+      "word": "a",
+      "start": 198.52,
+      "end": 198.6,
+      "start_frame": 5956,
+      "end_frame": 5958
+    },
+    {
+      "word": "cliff",
+      "start": 198.6,
+      "end": 198.82,
+      "start_frame": 5958,
+      "end_frame": 5965
+    },
+    {
+      "word": "top",
+      "start": 198.82,
+      "end": 199.12,
+      "start_frame": 5965,
+      "end_frame": 5974
+    },
+    {
+      "word": "fortress",
+      "start": 199.12,
+      "end": 199.52,
+      "start_frame": 5974,
+      "end_frame": 5986
+    },
+    {
+      "word": "that",
+      "start": 199.52,
+      "end": 200.3,
+      "start_frame": 5986,
+      "end_frame": 6009
+    },
+    {
+      "word": "no",
+      "start": 200.3,
+      "end": 200.56,
+      "start_frame": 6009,
+      "end_frame": 6017
+    },
+    {
+      "word": "ram",
+      "start": 200.56,
+      "end": 200.88,
+      "start_frame": 6017,
+      "end_frame": 6026
+    },
+    {
+      "word": "could",
+      "start": 200.88,
+      "end": 201.2,
+      "start_frame": 6026,
+      "end_frame": 6036
+    },
+    {
+      "word": "reach.",
+      "start": 201.2,
+      "end": 201.42,
+      "start_frame": 6036,
+      "end_frame": 6043
+    },
+    {
+      "word": "So",
+      "start": 202.22,
+      "end": 202.32,
+      "start_frame": 6067,
+      "end_frame": 6070
+    },
+    {
+      "word": "Rome",
+      "start": 202.32,
+      "end": 202.58,
+      "start_frame": 6070,
+      "end_frame": 6077
+    },
+    {
+      "word": "did",
+      "start": 202.58,
+      "end": 203.02,
+      "start_frame": 6077,
+      "end_frame": 6091
+    },
+    {
+      "word": "what",
+      "start": 203.02,
+      "end": 203.28,
+      "start_frame": 6091,
+      "end_frame": 6098
+    },
+    {
+      "word": "it",
+      "start": 203.28,
+      "end": 203.4,
+      "start_frame": 6098,
+      "end_frame": 6102
+    },
+    {
+      "word": "always",
+      "start": 203.4,
+      "end": 203.7,
+      "start_frame": 6102,
+      "end_frame": 6111
+    },
+    {
+      "word": "did.",
+      "start": 203.7,
+      "end": 204.22,
+      "start_frame": 6111,
+      "end_frame": 6127
+    },
+    {
+      "word": "It",
+      "start": 204.92,
+      "end": 204.98,
+      "start_frame": 6148,
+      "end_frame": 6149
+    },
+    {
+      "word": "dug.",
+      "start": 204.98,
+      "end": 205.24,
+      "start_frame": 6149,
+      "end_frame": 6157
+    },
+    {
+      "word": "Basket",
+      "start": 206.44,
+      "end": 206.44,
+      "start_frame": 6193,
+      "end_frame": 6193
+    },
+    {
+      "word": "by",
+      "start": 206.44,
+      "end": 206.7,
+      "start_frame": 6193,
+      "end_frame": 6201
+    },
+    {
+      "word": "basket,",
+      "start": 206.7,
+      "end": 207.12,
+      "start_frame": 6201,
+      "end_frame": 6214
+    },
+    {
+      "word": "it",
+      "start": 207.58,
+      "end": 207.78,
+      "start_frame": 6227,
+      "end_frame": 6233
+    },
+    {
+      "word": "heaped",
+      "start": 207.78,
+      "end": 208.08,
+      "start_frame": 6233,
+      "end_frame": 6242
+    },
+    {
+      "word": "up",
+      "start": 208.08,
+      "end": 208.22,
+      "start_frame": 6242,
+      "end_frame": 6247
+    },
+    {
+      "word": "a",
+      "start": 208.22,
+      "end": 208.36,
+      "start_frame": 6247,
+      "end_frame": 6251
+    },
+    {
+      "word": "ramp",
+      "start": 208.36,
+      "end": 208.58,
+      "start_frame": 6251,
+      "end_frame": 6257
+    },
+    {
+      "word": "until",
+      "start": 208.58,
+      "end": 209.1,
+      "start_frame": 6257,
+      "end_frame": 6273
+    },
+    {
+      "word": "the",
+      "start": 209.1,
+      "end": 209.36,
+      "start_frame": 6273,
+      "end_frame": 6281
+    },
+    {
+      "word": "walls",
+      "start": 209.36,
+      "end": 209.66,
+      "start_frame": 6281,
+      "end_frame": 6290
+    },
+    {
+      "word": "were",
+      "start": 209.66,
+      "end": 210.0,
+      "start_frame": 6290,
+      "end_frame": 6300
+    },
+    {
+      "word": "within",
+      "start": 210.0,
+      "end": 210.32,
+      "start_frame": 6300,
+      "end_frame": 6310
+    },
+    {
+      "word": "reach.",
+      "start": 210.32,
+      "end": 210.56,
+      "start_frame": 6310,
+      "end_frame": 6317
+    },
+    {
+      "word": "Up",
+      "start": 210.56,
+      "end": 211.12,
+      "start_frame": 6317,
+      "end_frame": 6334
+    },
+    {
+      "word": "in",
+      "start": 211.12,
+      "end": 211.7,
+      "start_frame": 6334,
+      "end_frame": 6351
+    },
+    {
+      "word": "Scotland,",
+      "start": 211.7,
+      "end": 212.0,
+      "start_frame": 6351,
+      "end_frame": 6360
+    },
+    {
+      "word": "at",
+      "start": 212.64,
+      "end": 212.76,
+      "start_frame": 6379,
+      "end_frame": 6383
+    },
+    {
+      "word": "a",
+      "start": 212.76,
+      "end": 212.82,
+      "start_frame": 6383,
+      "end_frame": 6385
+    },
+    {
+      "word": "fort",
+      "start": 212.82,
+      "end": 213.12,
+      "start_frame": 6385,
+      "end_frame": 6394
+    },
+    {
+      "word": "called",
+      "start": 213.12,
+      "end": 213.52,
+      "start_frame": 6394,
+      "end_frame": 6406
+    },
+    {
+      "word": "Inch",
+      "start": 213.52,
+      "end": 213.98,
+      "start_frame": 6406,
+      "end_frame": 6419
+    },
+    {
+      "word": "Tuthil,",
+      "start": 213.98,
+      "end": 214.42,
+      "start_frame": 6419,
+      "end_frame": 6433
+    },
+    {
+      "word": "Rome",
+      "start": 214.92,
+      "end": 215.1,
+      "start_frame": 6448,
+      "end_frame": 6453
+    },
+    {
+      "word": "gave",
+      "start": 215.1,
+      "end": 215.46,
+      "start_frame": 6453,
+      "end_frame": 6464
+    },
+    {
+      "word": "up",
+      "start": 215.46,
+      "end": 215.74,
+      "start_frame": 6464,
+      "end_frame": 6472
+    },
+    {
+      "word": "and",
+      "start": 215.74,
+      "end": 216.16,
+      "start_frame": 6472,
+      "end_frame": 6485
+    },
+    {
+      "word": "marched",
+      "start": 216.16,
+      "end": 216.4,
+      "start_frame": 6485,
+      "end_frame": 6492
+    },
+    {
+      "word": "away.",
+      "start": 216.4,
+      "end": 216.8,
+      "start_frame": 6492,
+      "end_frame": 6504
+    },
+    {
+      "word": "But",
+      "start": 217.48,
+      "end": 217.82,
+      "start_frame": 6524,
+      "end_frame": 6535
+    },
+    {
+      "word": "before",
+      "start": 217.82,
+      "end": 218.24,
+      "start_frame": 6535,
+      "end_frame": 6547
+    },
+    {
+      "word": "leaving,",
+      "start": 218.24,
+      "end": 218.96,
+      "start_frame": 6547,
+      "end_frame": 6569
+    },
+    {
+      "word": "the",
+      "start": 219.42,
+      "end": 219.54,
+      "start_frame": 6583,
+      "end_frame": 6586
+    },
+    {
+      "word": "soldiers",
+      "start": 219.54,
+      "end": 219.92,
+      "start_frame": 6586,
+      "end_frame": 6598
+    },
+    {
+      "word": "buried",
+      "start": 219.92,
+      "end": 220.38,
+      "start_frame": 6598,
+      "end_frame": 6611
+    },
+    {
+      "word": "nearly",
+      "start": 220.38,
+      "end": 220.96,
+      "start_frame": 6611,
+      "end_frame": 6629
+    },
+    {
+      "word": "a",
+      "start": 220.96,
+      "end": 221.38,
+      "start_frame": 6629,
+      "end_frame": 6641
+    },
+    {
+      "word": "million",
+      "start": 221.38,
+      "end": 221.76,
+      "start_frame": 6641,
+      "end_frame": 6653
+    },
+    {
+      "word": "iron",
+      "start": 221.76,
+      "end": 222.28,
+      "start_frame": 6653,
+      "end_frame": 6668
+    },
+    {
+      "word": "nails",
+      "start": 222.28,
+      "end": 222.74,
+      "start_frame": 6668,
+      "end_frame": 6682
+    },
+    {
+      "word": "in",
+      "start": 222.74,
+      "end": 223.06,
+      "start_frame": 6682,
+      "end_frame": 6692
+    },
+    {
+      "word": "a",
+      "start": 223.06,
+      "end": 223.14,
+      "start_frame": 6692,
+      "end_frame": 6694
+    },
+    {
+      "word": "pit",
+      "start": 223.14,
+      "end": 223.38,
+      "start_frame": 6694,
+      "end_frame": 6701
+    },
+    {
+      "word": "so",
+      "start": 223.38,
+      "end": 224.04,
+      "start_frame": 6701,
+      "end_frame": 6721
+    },
+    {
+      "word": "that",
+      "start": 224.04,
+      "end": 224.2,
+      "start_frame": 6721,
+      "end_frame": 6726
+    },
+    {
+      "word": "no",
+      "start": 224.2,
+      "end": 224.46,
+      "start_frame": 6726,
+      "end_frame": 6734
+    },
+    {
+      "word": "enemy",
+      "start": 224.46,
+      "end": 224.92,
+      "start_frame": 6734,
+      "end_frame": 6748
+    },
+    {
+      "word": "could",
+      "start": 224.92,
+      "end": 225.2,
+      "start_frame": 6748,
+      "end_frame": 6756
+    },
+    {
+      "word": "ever",
+      "start": 225.2,
+      "end": 225.52,
+      "start_frame": 6756,
+      "end_frame": 6766
+    },
+    {
+      "word": "use",
+      "start": 225.52,
+      "end": 225.92,
+      "start_frame": 6766,
+      "end_frame": 6778
+    },
+    {
+      "word": "them.",
+      "start": 225.92,
+      "end": 226.18,
+      "start_frame": 6778,
+      "end_frame": 6785
+    },
+    {
+      "word": "Copy",
+      "start": 226.84,
+      "end": 227.2,
+      "start_frame": 6805,
+      "end_frame": 6816
+    },
+    {
+      "word": "it,",
+      "start": 227.2,
+      "end": 227.44,
+      "start_frame": 6816,
+      "end_frame": 6823
+    },
+    {
+      "word": "improve",
+      "start": 227.88,
+      "end": 228.16,
+      "start_frame": 6836,
+      "end_frame": 6845
+    },
+    {
+      "word": "it,",
+      "start": 228.16,
+      "end": 228.58,
+      "start_frame": 6845,
+      "end_frame": 6857
+    },
+    {
+      "word": "write",
+      "start": 229.06,
+      "end": 229.22,
+      "start_frame": 6872,
+      "end_frame": 6877
+    },
+    {
+      "word": "it",
+      "start": 229.22,
+      "end": 229.42,
+      "start_frame": 6877,
+      "end_frame": 6883
+    },
+    {
+      "word": "down,",
+      "start": 229.42,
+      "end": 229.74,
+      "start_frame": 6883,
+      "end_frame": 6892
+    },
+    {
+      "word": "and",
+      "start": 230.22,
+      "end": 230.52,
+      "start_frame": 6907,
+      "end_frame": 6916
+    },
+    {
+      "word": "when",
+      "start": 230.52,
+      "end": 230.68,
+      "start_frame": 6916,
+      "end_frame": 6920
+    },
+    {
+      "word": "it",
+      "start": 230.68,
+      "end": 230.82,
+      "start_frame": 6920,
+      "end_frame": 6925
+    },
+    {
+      "word": "stops",
+      "start": 230.82,
+      "end": 231.1,
+      "start_frame": 6925,
+      "end_frame": 6933
+    },
+    {
+      "word": "working,",
+      "start": 231.1,
+      "end": 231.64,
+      "start_frame": 6933,
+      "end_frame": 6949
+    },
+    {
+      "word": "drop",
+      "start": 232.24,
+      "end": 232.46,
+      "start_frame": 6967,
+      "end_frame": 6974
+    },
+    {
+      "word": "it.",
+      "start": 232.46,
+      "end": 232.72,
+      "start_frame": 6974,
+      "end_frame": 6982
+    },
+    {
+      "word": "Rome",
+      "start": 233.66,
+      "end": 233.66,
+      "start_frame": 7010,
+      "end_frame": 7010
+    },
+    {
+      "word": "did",
+      "start": 233.66,
+      "end": 234.0,
+      "start_frame": 7010,
+      "end_frame": 7020
+    },
+    {
+      "word": "all",
+      "start": 234.0,
+      "end": 234.34,
+      "start_frame": 7020,
+      "end_frame": 7030
+    },
+    {
+      "word": "of",
+      "start": 234.34,
+      "end": 234.5,
+      "start_frame": 7030,
+      "end_frame": 7035
+    },
+    {
+      "word": "it,",
+      "start": 234.5,
+      "end": 234.68,
+      "start_frame": 7035,
+      "end_frame": 7040
+    },
+    {
+      "word": "including",
+      "start": 235.08,
+      "end": 235.56,
+      "start_frame": 7052,
+      "end_frame": 7067
+    },
+    {
+      "word": "the",
+      "start": 235.56,
+      "end": 235.9,
+      "start_frame": 7067,
+      "end_frame": 7077
+    },
+    {
+      "word": "last",
+      "start": 235.9,
+      "end": 236.18,
+      "start_frame": 7077,
+      "end_frame": 7085
+    },
+    {
+      "word": "part,",
+      "start": 236.18,
+      "end": 236.56,
+      "start_frame": 7085,
+      "end_frame": 7097
+    },
+    {
+      "word": "to",
+      "start": 237.04,
+      "end": 237.28,
+      "start_frame": 7111,
+      "end_frame": 7118
+    },
+    {
+      "word": "itself.",
+      "start": 237.28,
+      "end": 237.7,
+      "start_frame": 7118,
+      "end_frame": 7131
+    }
+  ]
+}
