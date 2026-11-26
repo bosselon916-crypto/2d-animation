@@ -26,10 +26,15 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Validate assets and sync config
+        run: |
+          python scripts/engine_25d.py --config assets/scene_config.json --validate-only --require-keyframes
+          python scripts/foley_mixer.py --config assets/scene_config.json --voice voiceover.mp3 --validate-only
+
       - name: Render 16:9 2.5D video frames
         run: |
           mkdir -p build
-          python scripts/engine_25d.py --config assets/scene_config.json --output build/video_raw.mp4
+          python scripts/engine_25d.py --config assets/scene_config.json --require-keyframes --output build/video_raw.mp4
 
       - name: Mix voiceover and situational foley
         run: |
